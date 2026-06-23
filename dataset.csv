@@ -1,0 +1,1101 @@
+Date,District,Apple Variety,Quantity in Peti,Current Rate per Kg,Weather Condition,Month,Year,Demand Level,Future Rate per Kg
+2024-10-16,Shopian,Red Delicious,278,93.97,Cloudy,10,2024,Low,89.16
+2023-05-23,Shopian,Red Delicious,80,125.18,Early Snow,5,2023,Low,134.23
+2023-04-06,Sopore,Golden Delicious,253,78.13,Sunny,4,2023,High,94.15
+2025-01-03,Srinagar,Gala,334,77.63,Rainy,1,2025,Medium,84.93
+2025-04-08,Shopian,Golden Delicious,334,81.24,Early Snow,4,2025,Medium,99.87
+2023-06-09,Sopore,Ambri,439,101.29,Sunny,6,2023,Low,94.76
+2023-04-10,Pulwama,Ambri,520,96.94,Cloudy,4,2023,Low,86.51
+2024-07-03,Shopian,Gala,350,86.2,Sunny,7,2024,High,102.44
+2025-04-29,Srinagar,Ambri,121,86.9,Rainy,4,2025,High,105.88
+2023-02-16,Sopore,Ambri,153,77.74,Sunny,2,2023,Low,70.73
+2024-01-25,Pulwama,Gala,429,76.73,Cloudy,1,2024,Low,73.38
+2023-12-30,Sopore,Ambri,225,85.54,Sunny,12,2023,High,99.1
+2024-06-30,Sopore,Golden Delicious,326,75.64,Early Snow,6,2024,Medium,92.97
+2025-08-05,Srinagar,Golden Delicious,284,40.79,Cloudy,8,2025,Low,45.0
+2025-04-21,Shopian,Ambri,117,105.19,Early Snow,4,2025,Medium,121.31
+2023-08-05,Srinagar,Ambri,561,70.19,Rainy,8,2023,High,91.28
+2024-02-10,Baramulla,Golden Delicious,302,49.89,Cloudy,2,2024,Low,46.73
+2025-02-01,Srinagar,Ambri,458,81.58,Early Snow,2,2025,High,107.15
+2024-01-06,Sopore,Golden Delicious,98,61.67,Early Snow,1,2024,Low,66.62
+2025-05-31,Shopian,Golden Delicious,482,74.37,Rainy,5,2025,High,91.12
+2024-09-02,Shopian,Gala,529,75.91,Early Snow,9,2024,High,104.81
+2024-06-25,Pulwama,Red Delicious,599,104.07,Sunny,6,2024,High,123.78
+2025-02-07,Pulwama,Ambri,495,63.17,Sunny,2,2025,Medium,66.01
+2023-06-11,Baramulla,Red Delicious,232,101.31,Cloudy,6,2023,High,124.68
+2024-06-03,Shopian,Ambri,432,112.75,Rainy,6,2024,Low,101.19
+2025-02-19,Sopore,Red Delicious,69,97.59,Cloudy,2,2025,Medium,101.43
+2023-04-25,Pulwama,Ambri,296,89.58,Rainy,4,2023,Low,87.46
+2025-06-18,Srinagar,Red Delicious,547,113.25,Sunny,6,2025,High,138.03
+2025-04-15,Shopian,Golden Delicious,536,78.29,Rainy,4,2025,High,94.11
+2025-08-27,Srinagar,Golden Delicious,483,52.65,Cloudy,8,2025,High,68.47
+2025-09-14,Sopore,Golden Delicious,432,46.17,Cloudy,9,2025,Medium,50.61
+2024-03-24,Srinagar,Gala,280,56.15,Sunny,3,2024,Low,51.95
+2023-03-07,Pulwama,Red Delicious,275,91.5,Rainy,3,2023,High,114.29
+2023-01-08,Shopian,Red Delicious,82,99.42,Rainy,1,2023,Low,97.49
+2025-05-30,Pulwama,Red Delicious,547,107.89,Rainy,5,2025,Medium,110.95
+2023-08-08,Srinagar,Golden Delicious,534,52.89,Early Snow,8,2023,Low,69.22
+2025-04-06,Baramulla,Golden Delicious,491,69.71,Sunny,4,2025,Low,72.43
+2023-12-29,Baramulla,Gala,105,44.04,Early Snow,12,2023,High,70.11
+2024-11-20,Shopian,Red Delicious,397,90.7,Early Snow,11,2024,High,120.41
+2025-03-30,Shopian,Golden Delicious,599,65.73,Rainy,3,2025,Low,58.19
+2024-04-04,Sopore,Gala,523,93.24,Rainy,4,2024,Medium,99.31
+2023-09-13,Shopian,Gala,65,81.82,Sunny,9,2023,Low,77.08
+2025-09-19,Shopian,Golden Delicious,547,48.53,Rainy,9,2025,Medium,52.02
+2024-05-07,Sopore,Gala,438,102.32,Sunny,5,2024,Low,98.07
+2023-01-03,Baramulla,Ambri,483,70.76,Early Snow,1,2023,Medium,89.3
+2024-12-14,Srinagar,Gala,353,65.78,Rainy,12,2024,Low,67.11
+2023-08-11,Shopian,Red Delicious,101,94.38,Cloudy,8,2023,Low,88.96
+2024-08-21,Baramulla,Golden Delicious,132,46.86,Sunny,8,2024,High,54.5
+2025-05-21,Sopore,Red Delicious,290,117.37,Sunny,5,2025,High,140.76
+2024-02-18,Shopian,Golden Delicious,133,65.04,Sunny,2,2024,High,79.09
+2024-03-05,Srinagar,Ambri,371,63.68,Cloudy,3,2024,Low,61.05
+2023-09-02,Pulwama,Gala,357,52.26,Rainy,9,2023,High,62.69
+2024-04-13,Pulwama,Red Delicious,152,103.71,Sunny,4,2024,Medium,109.92
+2023-03-17,Srinagar,Golden Delicious,407,65.09,Cloudy,3,2023,Low,64.1
+2025-06-21,Shopian,Golden Delicious,211,87.06,Cloudy,6,2025,Medium,91.84
+2024-03-24,Srinagar,Ambri,356,59.65,Sunny,3,2024,High,73.52
+2025-08-12,Shopian,Golden Delicious,159,65.48,Cloudy,8,2025,Low,71.32
+2025-01-30,Srinagar,Golden Delicious,265,48.46,Cloudy,1,2025,Medium,54.36
+2025-01-04,Pulwama,Golden Delicious,550,49.72,Cloudy,1,2025,High,58.67
+2023-09-15,Shopian,Red Delicious,95,99.14,Early Snow,9,2023,Medium,118.4
+2023-01-04,Pulwama,Golden Delicious,502,56.33,Cloudy,1,2023,Low,52.97
+2024-07-18,Baramulla,Red Delicious,202,116.22,Sunny,7,2024,Low,105.39
+2024-07-12,Shopian,Ambri,180,114.69,Rainy,7,2024,Medium,126.26
+2023-02-12,Pulwama,Ambri,265,67.08,Sunny,2,2023,Medium,70.38
+2024-11-29,Sopore,Red Delicious,466,85.8,Cloudy,11,2024,High,102.16
+2025-09-24,Srinagar,Golden Delicious,231,40.0,Rainy,9,2025,Low,45.0
+2025-06-21,Baramulla,Red Delicious,390,96.5,Rainy,6,2025,High,117.4
+2025-03-12,Baramulla,Golden Delicious,160,42.64,Cloudy,3,2025,Low,48.03
+2024-01-27,Shopian,Gala,521,73.73,Rainy,1,2024,Low,70.39
+2023-12-25,Pulwama,Golden Delicious,247,56.51,Rainy,12,2023,Low,52.17
+2024-02-13,Pulwama,Ambri,409,76.82,Sunny,2,2024,Medium,85.74
+2024-10-18,Srinagar,Gala,168,42.14,Cloudy,10,2024,Low,45.0
+2025-06-17,Pulwama,Golden Delicious,161,72.08,Cloudy,6,2025,Low,72.22
+2024-09-02,Baramulla,Ambri,573,55.1,Cloudy,9,2024,Medium,56.14
+2023-04-29,Baramulla,Golden Delicious,496,74.18,Cloudy,4,2023,Low,72.65
+2023-01-02,Srinagar,Golden Delicious,121,52.0,Cloudy,1,2023,Medium,58.04
+2025-08-29,Pulwama,Ambri,357,69.56,Sunny,8,2025,High,85.69
+2024-06-03,Pulwama,Gala,352,87.34,Cloudy,6,2024,Medium,90.2
+2024-07-21,Sopore,Golden Delicious,438,94.93,Early Snow,7,2024,High,127.59
+2024-11-24,Sopore,Ambri,50,65.47,Early Snow,11,2024,High,94.26
+2023-11-08,Pulwama,Golden Delicious,379,40.0,Early Snow,11,2023,High,65.36
+2024-04-21,Baramulla,Gala,534,94.27,Rainy,4,2024,High,110.95
+2025-03-23,Sopore,Red Delicious,393,102.71,Cloudy,3,2025,High,124.35
+2023-04-06,Sopore,Ambri,200,111.58,Rainy,4,2023,Low,111.11
+2023-01-26,Shopian,Golden Delicious,124,63.04,Early Snow,1,2023,High,87.23
+2024-04-11,Baramulla,Golden Delicious,459,62.88,Early Snow,4,2024,Medium,77.43
+2023-09-07,Sopore,Red Delicious,274,84.38,Sunny,9,2023,Medium,90.4
+2023-06-30,Srinagar,Gala,305,87.21,Sunny,6,2023,High,107.77
+2025-07-28,Shopian,Gala,593,100.1,Rainy,7,2025,Medium,109.46
+2024-07-26,Srinagar,Ambri,566,92.88,Early Snow,7,2024,High,131.97
+2024-03-12,Srinagar,Gala,536,70.01,Rainy,3,2024,High,82.94
+2024-04-05,Pulwama,Golden Delicious,546,61.43,Cloudy,4,2024,High,77.09
+2024-10-03,Sopore,Ambri,342,73.21,Early Snow,10,2024,Low,85.03
+2023-08-29,Pulwama,Ambri,132,78.79,Cloudy,8,2023,High,95.39
+2023-05-22,Sopore,Golden Delicious,206,73.23,Early Snow,5,2023,High,96.67
+2024-12-24,Sopore,Red Delicious,388,91.43,Early Snow,12,2024,Medium,111.0
+2024-07-09,Baramulla,Gala,480,86.71,Sunny,7,2024,Low,79.3
+2024-02-03,Srinagar,Red Delicious,56,86.39,Early Snow,2,2024,Medium,104.55
+2025-08-23,Pulwama,Ambri,275,67.93,Early Snow,8,2025,Medium,85.39
+2024-05-14,Sopore,Ambri,79,105.47,Early Snow,5,2024,Medium,119.04
+2024-02-03,Pulwama,Gala,180,67.86,Rainy,2,2024,Medium,74.54
+2024-09-29,Srinagar,Red Delicious,77,83.66,Early Snow,9,2024,High,116.37
+2023-03-27,Baramulla,Golden Delicious,101,40.0,Early Snow,3,2023,Low,50.19
+2023-09-24,Baramulla,Ambri,384,69.12,Rainy,9,2023,Medium,75.66
+2023-12-12,Baramulla,Ambri,133,79.12,Early Snow,12,2023,Medium,107.68
+2024-04-26,Shopian,Red Delicious,120,124.57,Cloudy,4,2024,Low,120.52
+2025-03-10,Shopian,Red Delicious,70,107.63,Rainy,3,2025,Low,103.82
+2024-09-28,Sopore,Golden Delicious,167,47.48,Rainy,9,2024,Medium,54.76
+2024-07-31,Sopore,Gala,221,88.82,Cloudy,7,2024,Medium,93.11
+2024-09-12,Srinagar,Red Delicious,160,71.12,Rainy,9,2024,Medium,76.37
+2024-08-15,Shopian,Ambri,253,108.52,Early Snow,8,2024,Medium,119.92
+2023-03-19,Srinagar,Golden Delicious,358,55.49,Sunny,3,2023,High,63.98
+2025-05-20,Srinagar,Red Delicious,595,101.22,Sunny,5,2025,Medium,109.49
+2024-03-14,Pulwama,Red Delicious,480,85.51,Cloudy,3,2024,Low,78.73
+2025-04-22,Baramulla,Red Delicious,520,99.28,Early Snow,4,2025,Medium,118.32
+2024-12-25,Sopore,Gala,584,69.16,Rainy,12,2024,High,85.18
+2025-09-15,Pulwama,Gala,324,55.36,Early Snow,9,2025,Medium,70.41
+2023-11-27,Sopore,Red Delicious,299,102.15,Cloudy,11,2023,Medium,109.05
+2025-02-07,Baramulla,Gala,556,48.8,Cloudy,2,2025,Low,49.48
+2025-05-21,Pulwama,Golden Delicious,413,64.71,Early Snow,5,2025,Low,77.8
+2025-03-27,Pulwama,Ambri,332,68.66,Cloudy,3,2025,High,83.61
+2024-07-23,Shopian,Golden Delicious,466,89.04,Sunny,7,2024,Low,87.73
+2024-05-15,Srinagar,Golden Delicious,552,60.4,Early Snow,5,2024,High,85.46
+2024-04-03,Shopian,Red Delicious,464,116.2,Cloudy,4,2024,Low,107.62
+2024-12-09,Sopore,Ambri,593,99.12,Cloudy,12,2024,Medium,105.33
+2023-12-19,Baramulla,Ambri,514,64.91,Cloudy,12,2023,High,82.4
+2023-10-05,Pulwama,Ambri,247,81.98,Rainy,10,2023,Low,81.88
+2023-11-20,Shopian,Golden Delicious,545,42.85,Rainy,11,2023,Low,45.0
+2023-10-11,Srinagar,Ambri,353,75.14,Sunny,10,2023,Low,70.5
+2023-08-21,Pulwama,Golden Delicious,596,53.55,Cloudy,8,2023,Low,55.52
+2023-05-10,Pulwama,Red Delicious,349,97.58,Sunny,5,2023,High,117.04
+2024-12-15,Sopore,Gala,341,49.07,Sunny,12,2024,Low,46.09
+2024-04-25,Baramulla,Gala,102,82.98,Cloudy,4,2024,Low,75.94
+2023-09-16,Baramulla,Red Delicious,553,88.06,Sunny,9,2023,Medium,88.77
+2023-03-17,Srinagar,Red Delicious,361,81.48,Rainy,3,2023,Low,78.72
+2023-03-29,Sopore,Red Delicious,281,106.53,Early Snow,3,2023,High,135.2
+2025-03-05,Srinagar,Gala,354,74.31,Early Snow,3,2025,Medium,91.34
+2025-05-30,Srinagar,Gala,111,77.15,Cloudy,5,2025,High,95.11
+2024-09-16,Shopian,Golden Delicious,133,56.59,Rainy,9,2024,Medium,59.79
+2023-06-10,Sopore,Golden Delicious,52,80.56,Sunny,6,2023,Low,76.35
+2024-02-23,Baramulla,Gala,287,65.91,Cloudy,2,2024,Low,66.31
+2023-10-23,Pulwama,Gala,289,67.69,Sunny,10,2023,High,79.13
+2025-08-04,Pulwama,Golden Delicious,280,67.06,Early Snow,8,2025,Low,71.5
+2024-10-25,Sopore,Ambri,111,73.79,Rainy,10,2024,Low,73.18
+2023-06-19,Pulwama,Ambri,529,97.25,Early Snow,6,2023,Low,102.66
+2024-12-06,Pulwama,Gala,555,63.34,Cloudy,12,2024,High,76.36
+2024-03-24,Shopian,Red Delicious,380,95.29,Early Snow,3,2024,High,129.13
+2024-09-10,Pulwama,Red Delicious,71,77.86,Sunny,9,2024,Low,73.0
+2025-02-22,Pulwama,Red Delicious,581,92.2,Rainy,2,2025,Medium,98.12
+2024-10-29,Baramulla,Ambri,496,71.5,Rainy,10,2024,High,89.11
+2024-10-12,Baramulla,Red Delicious,468,68.37,Early Snow,10,2024,Medium,83.69
+2023-12-08,Pulwama,Red Delicious,471,90.98,Rainy,12,2023,Medium,97.81
+2024-12-11,Baramulla,Ambri,87,74.83,Early Snow,12,2024,High,103.41
+2024-04-10,Shopian,Ambri,168,120.22,Cloudy,4,2024,Medium,123.45
+2025-09-20,Baramulla,Red Delicious,105,79.38,Early Snow,9,2025,Medium,95.77
+2023-07-12,Srinagar,Ambri,502,93.26,Early Snow,7,2023,High,127.55
+2025-02-17,Shopian,Golden Delicious,184,71.6,Cloudy,2,2025,High,89.78
+2025-08-07,Pulwama,Gala,79,75.44,Early Snow,8,2025,Low,84.96
+2025-09-23,Srinagar,Golden Delicious,64,45.46,Rainy,9,2025,Medium,49.53
+2024-07-19,Baramulla,Red Delicious,522,107.59,Rainy,7,2024,Low,101.44
+2025-08-27,Shopian,Golden Delicious,348,65.78,Early Snow,8,2025,High,94.43
+2024-06-05,Pulwama,Gala,299,78.45,Early Snow,6,2024,Medium,101.73
+2024-04-12,Srinagar,Golden Delicious,570,61.95,Early Snow,4,2024,Low,69.11
+2025-02-03,Sopore,Red Delicious,398,104.26,Cloudy,2,2025,Medium,111.63
+2025-08-14,Srinagar,Ambri,355,79.99,Sunny,8,2025,Medium,86.88
+2025-05-07,Srinagar,Gala,545,84.9,Rainy,5,2025,Medium,87.21
+2023-12-20,Pulwama,Gala,243,65.61,Early Snow,12,2023,Medium,80.58
+2024-12-15,Sopore,Gala,94,82.8,Rainy,12,2024,Medium,87.36
+2023-11-22,Baramulla,Gala,205,48.4,Early Snow,11,2023,High,71.7
+2024-05-22,Shopian,Golden Delicious,500,88.3,Cloudy,5,2024,Low,82.78
+2023-04-13,Srinagar,Gala,197,78.42,Sunny,4,2023,High,95.91
+2024-02-24,Sopore,Red Delicious,396,96.96,Early Snow,2,2024,Medium,112.44
+2024-09-30,Baramulla,Red Delicious,596,71.23,Cloudy,9,2024,High,87.61
+2024-01-25,Pulwama,Gala,120,53.42,Sunny,1,2024,High,62.21
+2023-08-29,Pulwama,Golden Delicious,150,44.25,Sunny,8,2023,Medium,48.61
+2025-02-17,Shopian,Gala,356,82.49,Rainy,2,2025,High,104.29
+2025-07-14,Shopian,Red Delicious,350,126.86,Cloudy,7,2025,Low,118.69
+2024-01-03,Pulwama,Gala,593,64.85,Rainy,1,2024,Low,60.36
+2024-02-26,Srinagar,Golden Delicious,130,49.85,Rainy,2,2024,Low,49.0
+2024-09-16,Baramulla,Golden Delicious,196,42.58,Early Snow,9,2024,High,63.49
+2023-08-26,Baramulla,Ambri,59,79.15,Early Snow,8,2023,Medium,100.75
+2025-07-09,Baramulla,Ambri,502,94.13,Rainy,7,2025,Low,90.92
+2025-08-25,Pulwama,Ambri,306,80.52,Early Snow,8,2025,High,108.39
+2024-04-12,Pulwama,Golden Delicious,159,71.79,Early Snow,4,2024,Medium,88.83
+2023-08-31,Baramulla,Ambri,352,75.78,Cloudy,8,2023,High,89.83
+2023-01-23,Baramulla,Ambri,100,75.2,Sunny,1,2023,High,92.97
+2025-07-21,Srinagar,Gala,410,96.61,Cloudy,7,2025,Low,94.83
+2023-08-13,Sopore,Ambri,149,102.23,Rainy,8,2023,High,120.26
+2025-07-14,Shopian,Ambri,423,116.98,Early Snow,7,2025,Low,122.83
+2025-01-19,Sopore,Red Delicious,475,112.52,Cloudy,1,2025,Medium,115.1
+2023-06-29,Sopore,Golden Delicious,563,73.28,Cloudy,6,2023,High,87.47
+2025-07-24,Pulwama,Golden Delicious,352,53.01,Cloudy,7,2025,Medium,56.43
+2025-02-03,Pulwama,Red Delicious,194,78.93,Early Snow,2,2025,Low,88.49
+2025-02-11,Sopore,Gala,454,77.73,Cloudy,2,2025,Low,80.59
+2023-01-15,Pulwama,Red Delicious,318,92.6,Early Snow,1,2023,Medium,107.87
+2024-08-21,Baramulla,Ambri,289,67.81,Sunny,8,2024,High,84.46
+2024-04-27,Shopian,Ambri,114,99.44,Rainy,4,2024,High,124.85
+2024-10-12,Baramulla,Ambri,193,74.44,Early Snow,10,2024,Low,82.59
+2023-02-16,Shopian,Ambri,149,76.29,Early Snow,2,2023,Low,89.72
+2023-08-29,Srinagar,Golden Delicious,429,49.08,Early Snow,8,2023,Medium,69.79
+2024-11-17,Srinagar,Gala,151,42.24,Rainy,11,2024,Medium,45.44
+2025-05-03,Baramulla,Gala,429,85.04,Cloudy,5,2025,Low,81.68
+2023-08-11,Baramulla,Gala,151,61.4,Rainy,8,2023,Medium,68.27
+2024-12-03,Pulwama,Ambri,332,66.46,Sunny,12,2024,Medium,71.03
+2023-07-14,Shopian,Gala,267,100.96,Sunny,7,2023,High,122.65
+2024-10-19,Srinagar,Red Delicious,299,80.69,Sunny,10,2024,Medium,82.32
+2023-05-09,Srinagar,Golden Delicious,262,57.73,Sunny,5,2023,High,75.22
+2024-08-23,Sopore,Golden Delicious,52,62.66,Cloudy,8,2024,Low,59.15
+2023-10-11,Sopore,Golden Delicious,162,62.41,Cloudy,10,2023,Low,61.52
+2024-11-07,Shopian,Golden Delicious,293,64.43,Sunny,11,2024,Medium,69.63
+2024-08-25,Pulwama,Red Delicious,103,101.49,Rainy,8,2024,Medium,111.76
+2023-05-10,Baramulla,Red Delicious,509,103.01,Sunny,5,2023,Medium,110.92
+2025-03-07,Pulwama,Red Delicious,276,90.16,Early Snow,3,2025,High,124.79
+2025-08-26,Srinagar,Red Delicious,81,77.28,Cloudy,8,2025,Medium,84.34
+2023-03-04,Baramulla,Gala,160,73.47,Early Snow,3,2023,High,96.21
+2024-05-17,Baramulla,Red Delicious,201,95.53,Sunny,5,2024,Medium,94.41
+2023-03-09,Sopore,Ambri,593,82.84,Cloudy,3,2023,Medium,89.99
+2023-10-29,Baramulla,Gala,167,67.02,Sunny,10,2023,High,82.3
+2025-05-23,Srinagar,Golden Delicious,283,83.03,Early Snow,5,2025,Medium,95.89
+2024-02-28,Pulwama,Gala,147,51.37,Early Snow,2,2024,Medium,68.2
+2023-11-17,Baramulla,Ambri,206,68.07,Cloudy,11,2023,Medium,72.97
+2024-12-04,Baramulla,Red Delicious,145,68.46,Sunny,12,2024,Low,66.35
+2024-03-18,Shopian,Ambri,111,79.56,Rainy,3,2024,High,98.5
+2024-08-23,Srinagar,Ambri,412,77.93,Sunny,8,2024,Medium,80.11
+2025-06-13,Baramulla,Red Delicious,369,100.89,Cloudy,6,2025,High,117.85
+2023-12-27,Shopian,Golden Delicious,543,64.5,Rainy,12,2023,High,82.04
+2023-08-18,Shopian,Ambri,335,82.11,Cloudy,8,2023,Low,80.41
+2024-08-10,Sopore,Gala,323,70.76,Sunny,8,2024,High,84.0
+2023-01-30,Sopore,Ambri,409,84.14,Cloudy,1,2023,Medium,86.03
+2023-01-07,Sopore,Golden Delicious,195,55.57,Early Snow,1,2023,Low,63.42
+2025-01-28,Shopian,Red Delicious,479,115.72,Rainy,1,2025,Medium,120.83
+2024-04-09,Pulwama,Golden Delicious,382,64.4,Cloudy,4,2024,Medium,70.04
+2025-03-06,Srinagar,Red Delicious,211,84.1,Sunny,3,2025,Low,80.03
+2025-02-11,Srinagar,Red Delicious,503,89.91,Sunny,2,2025,Medium,97.18
+2024-11-08,Baramulla,Gala,329,50.76,Early Snow,11,2024,Medium,66.03
+2023-08-09,Srinagar,Red Delicious,163,82.8,Cloudy,8,2023,Medium,80.89
+2023-10-18,Srinagar,Gala,275,42.88,Cloudy,10,2023,Low,47.69
+2024-02-09,Srinagar,Red Delicious,358,98.16,Sunny,2,2024,Low,92.6
+2025-08-26,Sopore,Golden Delicious,385,64.61,Cloudy,8,2025,Medium,70.54
+2023-05-03,Shopian,Gala,182,124.63,Early Snow,5,2023,Low,132.53
+2024-01-25,Srinagar,Golden Delicious,456,48.98,Cloudy,1,2024,Low,46.22
+2025-06-01,Shopian,Gala,129,87.15,Sunny,6,2025,Medium,92.76
+2025-06-01,Pulwama,Gala,477,78.95,Early Snow,6,2025,High,103.53
+2023-10-24,Shopian,Gala,225,64.83,Sunny,10,2023,Medium,66.59
+2025-03-31,Srinagar,Gala,497,78.5,Cloudy,3,2025,Low,78.29
+2025-05-14,Shopian,Golden Delicious,460,84.94,Early Snow,5,2025,High,119.12
+2024-06-20,Shopian,Gala,397,100.62,Cloudy,6,2024,High,118.13
+2023-08-15,Pulwama,Golden Delicious,166,62.18,Sunny,8,2023,High,78.12
+2024-06-27,Srinagar,Golden Delicious,201,61.7,Cloudy,6,2024,Medium,66.13
+2023-08-30,Shopian,Golden Delicious,227,58.0,Cloudy,8,2023,Low,53.05
+2024-09-08,Sopore,Red Delicious,555,92.41,Rainy,9,2024,High,117.0
+2024-04-20,Srinagar,Gala,373,73.81,Cloudy,4,2024,High,91.57
+2023-06-04,Baramulla,Red Delicious,360,99.79,Early Snow,6,2023,Medium,115.33
+2025-03-26,Pulwama,Red Delicious,125,80.26,Cloudy,3,2025,High,94.71
+2023-11-14,Baramulla,Gala,427,55.39,Sunny,11,2023,Low,52.36
+2025-05-01,Pulwama,Red Delicious,569,107.16,Sunny,5,2025,High,128.08
+2024-01-29,Baramulla,Red Delicious,242,83.09,Early Snow,1,2024,High,109.83
+2023-11-26,Srinagar,Gala,511,50.39,Rainy,11,2023,Low,52.62
+2023-04-16,Pulwama,Red Delicious,303,109.01,Rainy,4,2023,Low,100.18
+2024-12-25,Baramulla,Gala,431,65.79,Rainy,12,2024,Medium,73.04
+2025-07-28,Pulwama,Gala,103,71.64,Early Snow,7,2025,Medium,90.27
+2025-03-19,Pulwama,Red Delicious,445,79.7,Cloudy,3,2025,Low,78.44
+2023-10-18,Pulwama,Golden Delicious,194,40.0,Cloudy,10,2023,Low,45.0
+2025-07-27,Pulwama,Ambri,136,81.98,Early Snow,7,2025,Low,90.93
+2023-11-14,Srinagar,Gala,589,57.08,Cloudy,11,2023,Low,53.66
+2023-04-06,Baramulla,Ambri,366,100.11,Sunny,4,2023,Medium,100.13
+2023-07-04,Sopore,Ambri,281,104.47,Early Snow,7,2023,Low,107.39
+2023-05-21,Sopore,Red Delicious,569,109.79,Cloudy,5,2023,Low,103.95
+2025-02-28,Srinagar,Red Delicious,184,78.12,Cloudy,2,2025,High,93.68
+2024-09-03,Baramulla,Golden Delicious,219,48.05,Rainy,9,2024,Low,46.51
+2025-01-08,Baramulla,Red Delicious,293,91.69,Early Snow,1,2025,Medium,105.3
+2025-09-19,Baramulla,Ambri,596,69.24,Early Snow,9,2025,Low,83.64
+2023-09-02,Pulwama,Gala,501,40.0,Rainy,9,2023,Medium,45.0
+2024-04-17,Pulwama,Gala,254,89.62,Early Snow,4,2024,Low,97.05
+2025-03-31,Srinagar,Golden Delicious,542,52.97,Cloudy,3,2025,Low,50.86
+2025-06-14,Pulwama,Red Delicious,135,105.69,Sunny,6,2025,Medium,110.22
+2025-02-20,Sopore,Ambri,200,94.34,Early Snow,2,2025,High,126.25
+2025-04-30,Baramulla,Red Delicious,407,107.7,Rainy,4,2025,Medium,111.46
+2025-08-10,Shopian,Gala,564,76.1,Sunny,8,2025,Medium,79.8
+2024-01-18,Sopore,Gala,279,78.16,Sunny,1,2024,Medium,81.9
+2023-01-29,Pulwama,Red Delicious,190,87.32,Cloudy,1,2023,Low,89.81
+2023-02-09,Pulwama,Gala,530,71.97,Rainy,2,2023,High,86.79
+2024-04-04,Srinagar,Red Delicious,312,114.61,Sunny,4,2024,Low,106.92
+2023-08-09,Sopore,Gala,293,58.7,Sunny,8,2023,Medium,60.68
+2023-11-05,Shopian,Red Delicious,518,75.03,Rainy,11,2023,Medium,78.98
+2023-03-06,Shopian,Gala,577,80.15,Sunny,3,2023,High,102.2
+2024-08-11,Sopore,Golden Delicious,51,62.62,Cloudy,8,2024,Medium,66.96
+2024-09-21,Pulwama,Golden Delicious,137,46.64,Early Snow,9,2024,Low,52.34
+2024-06-20,Pulwama,Red Delicious,531,106.88,Sunny,6,2024,Medium,114.19
+2023-02-14,Baramulla,Ambri,66,63.17,Cloudy,2,2023,High,81.08
+2024-01-01,Shopian,Ambri,156,92.71,Rainy,1,2024,High,110.37
+2025-03-01,Srinagar,Ambri,410,80.06,Rainy,3,2025,Low,83.87
+2024-07-13,Pulwama,Golden Delicious,540,71.45,Early Snow,7,2024,High,99.91
+2024-10-08,Sopore,Golden Delicious,518,46.33,Sunny,10,2024,High,55.73
+2023-02-07,Pulwama,Golden Delicious,92,56.64,Sunny,2,2023,Low,53.41
+2023-11-20,Pulwama,Gala,87,55.57,Early Snow,11,2023,Medium,71.14
+2025-02-10,Sopore,Ambri,389,88.83,Cloudy,2,2025,Low,85.95
+2023-10-07,Shopian,Ambri,500,88.3,Early Snow,10,2023,Medium,103.77
+2025-07-05,Baramulla,Ambri,559,92.84,Rainy,7,2025,Medium,94.9
+2024-01-12,Srinagar,Ambri,484,71.45,Sunny,1,2024,High,88.3
+2023-03-22,Baramulla,Golden Delicious,155,56.06,Cloudy,3,2023,Medium,58.29
+2023-03-23,Pulwama,Ambri,486,81.96,Cloudy,3,2023,Medium,91.03
+2023-06-20,Baramulla,Ambri,411,98.31,Early Snow,6,2023,Low,111.11
+2024-09-21,Baramulla,Ambri,465,58.81,Sunny,9,2024,Low,54.2
+2024-01-08,Srinagar,Golden Delicious,498,40.0,Sunny,1,2024,Low,45.49
+2023-02-05,Sopore,Red Delicious,425,100.23,Rainy,2,2023,High,120.1
+2024-01-06,Baramulla,Red Delicious,510,87.24,Rainy,1,2024,High,101.95
+2025-08-29,Pulwama,Ambri,190,94.57,Early Snow,8,2025,Low,102.5
+2024-06-26,Pulwama,Gala,335,85.88,Cloudy,6,2024,High,105.94
+2023-09-13,Shopian,Red Delicious,580,93.85,Rainy,9,2023,Medium,99.52
+2024-02-01,Srinagar,Red Delicious,506,78.68,Cloudy,2,2024,Medium,85.09
+2023-08-08,Srinagar,Ambri,175,90.06,Early Snow,8,2023,Low,102.09
+2023-05-19,Shopian,Gala,505,112.75,Rainy,5,2023,High,133.13
+2023-03-31,Pulwama,Ambri,347,67.08,Sunny,3,2023,High,81.76
+2025-07-01,Pulwama,Golden Delicious,570,70.45,Rainy,7,2025,Medium,78.73
+2023-08-18,Shopian,Golden Delicious,555,51.46,Rainy,8,2023,Low,55.9
+2023-01-27,Pulwama,Ambri,182,73.74,Early Snow,1,2023,High,100.52
+2024-09-18,Shopian,Red Delicious,540,81.9,Cloudy,9,2024,Medium,81.94
+2024-06-22,Baramulla,Gala,374,91.59,Sunny,6,2024,Low,87.65
+2024-10-19,Shopian,Gala,579,59.68,Early Snow,10,2024,High,81.75
+2023-12-19,Sopore,Golden Delicious,564,57.31,Rainy,12,2023,Medium,67.32
+2025-07-21,Shopian,Red Delicious,218,117.92,Rainy,7,2025,Medium,118.41
+2023-06-15,Pulwama,Golden Delicious,340,68.03,Cloudy,6,2023,High,82.42
+2025-05-16,Shopian,Ambri,331,88.42,Rainy,5,2025,High,106.52
+2023-05-09,Pulwama,Red Delicious,207,103.15,Rainy,5,2023,High,125.71
+2023-06-25,Srinagar,Ambri,133,109.79,Sunny,6,2023,Low,107.19
+2023-02-16,Srinagar,Ambri,476,72.85,Rainy,2,2023,High,85.46
+2024-09-24,Shopian,Gala,359,90.59,Cloudy,9,2024,High,109.36
+2024-05-09,Sopore,Gala,124,95.11,Cloudy,5,2024,Medium,100.04
+2024-12-06,Shopian,Golden Delicious,545,66.58,Early Snow,12,2024,Medium,83.15
+2024-04-20,Sopore,Ambri,376,100.41,Rainy,4,2024,Medium,103.77
+2025-01-21,Pulwama,Gala,577,64.74,Rainy,1,2025,Medium,68.11
+2024-07-29,Shopian,Ambri,175,104.3,Rainy,7,2024,Medium,109.62
+2023-10-01,Baramulla,Golden Delicious,101,40.0,Rainy,10,2023,Low,45.51
+2023-10-25,Baramulla,Gala,385,40.0,Rainy,10,2023,Low,45.0
+2025-08-14,Srinagar,Ambri,560,84.97,Rainy,8,2025,Low,75.25
+2024-06-11,Baramulla,Gala,73,82.26,Cloudy,6,2024,Medium,86.15
+2023-04-03,Baramulla,Gala,411,73.74,Rainy,4,2023,Low,69.03
+2023-02-19,Shopian,Ambri,531,81.12,Early Snow,2,2023,High,115.54
+2023-10-20,Srinagar,Red Delicious,187,82.49,Sunny,10,2023,Medium,91.3
+2025-06-22,Pulwama,Ambri,96,100.77,Early Snow,6,2025,Medium,114.38
+2024-02-15,Shopian,Golden Delicious,345,60.8,Cloudy,2,2024,High,76.39
+2023-03-17,Baramulla,Gala,171,55.22,Cloudy,3,2023,High,70.64
+2023-05-12,Shopian,Gala,424,98.08,Cloudy,5,2023,Medium,101.96
+2025-02-12,Sopore,Golden Delicious,91,65.69,Early Snow,2,2025,High,93.88
+2023-02-16,Shopian,Golden Delicious,581,62.11,Cloudy,2,2023,Medium,70.59
+2024-04-12,Sopore,Golden Delicious,376,71.35,Cloudy,4,2024,High,88.9
+2023-06-16,Baramulla,Ambri,571,99.74,Cloudy,6,2023,High,118.77
+2024-06-29,Baramulla,Ambri,427,97.61,Early Snow,6,2024,Low,101.1
+2023-12-06,Shopian,Gala,77,87.39,Cloudy,12,2023,High,104.94
+2024-09-03,Baramulla,Ambri,102,60.82,Rainy,9,2024,High,78.09
+2024-08-20,Baramulla,Golden Delicious,298,44.37,Early Snow,8,2024,Low,52.71
+2023-02-02,Srinagar,Red Delicious,501,72.55,Rainy,2,2023,Low,72.11
+2023-11-18,Baramulla,Golden Delicious,258,40.0,Early Snow,11,2023,High,68.26
+2024-02-25,Srinagar,Gala,191,48.34,Sunny,2,2024,High,65.68
+2024-06-15,Sopore,Ambri,435,106.69,Early Snow,6,2024,High,139.4
+2023-11-18,Sopore,Gala,412,60.64,Cloudy,11,2023,High,75.93
+2024-11-23,Pulwama,Gala,335,54.7,Rainy,11,2024,Low,57.54
+2024-07-25,Pulwama,Golden Delicious,262,70.91,Cloudy,7,2024,Medium,76.36
+2024-12-07,Baramulla,Ambri,330,72.09,Early Snow,12,2024,Medium,88.92
+2023-10-22,Shopian,Gala,199,72.46,Early Snow,10,2023,Medium,84.33
+2023-10-25,Shopian,Ambri,502,69.21,Sunny,10,2023,Medium,76.44
+2024-11-02,Pulwama,Gala,327,56.37,Rainy,11,2024,Low,55.18
+2025-08-13,Srinagar,Ambri,295,75.15,Rainy,8,2025,Low,73.68
+2023-09-06,Shopian,Golden Delicious,152,50.68,Rainy,9,2023,Low,48.28
+2024-02-28,Pulwama,Gala,190,66.57,Sunny,2,2024,High,78.62
+2023-01-06,Srinagar,Golden Delicious,537,53.27,Early Snow,1,2023,High,73.15
+2024-05-03,Sopore,Ambri,110,113.23,Cloudy,5,2024,Medium,119.65
+2025-07-18,Shopian,Golden Delicious,477,87.05,Sunny,7,2025,Low,86.29
+2025-06-22,Sopore,Red Delicious,240,128.32,Early Snow,6,2025,Medium,148.36
+2025-08-17,Pulwama,Red Delicious,159,70.27,Sunny,8,2025,Medium,71.43
+2025-08-08,Pulwama,Ambri,586,70.0,Early Snow,8,2025,High,97.58
+2024-05-20,Sopore,Gala,165,99.14,Cloudy,5,2024,Low,92.05
+2023-12-05,Sopore,Gala,240,76.49,Cloudy,12,2023,High,90.7
+2023-01-15,Pulwama,Ambri,465,70.11,Rainy,1,2023,Low,63.88
+2025-04-26,Baramulla,Ambri,147,87.61,Sunny,4,2025,Medium,88.55
+2023-07-09,Sopore,Gala,56,87.19,Cloudy,7,2023,Low,86.63
+2023-09-25,Baramulla,Golden Delicious,387,40.0,Early Snow,9,2023,Medium,64.9
+2023-11-06,Srinagar,Red Delicious,418,78.95,Cloudy,11,2023,High,96.35
+2024-12-10,Sopore,Red Delicious,364,88.13,Sunny,12,2024,Medium,95.23
+2023-06-13,Baramulla,Ambri,352,90.39,Sunny,6,2023,High,109.31
+2024-01-12,Srinagar,Golden Delicious,539,70.48,Rainy,1,2024,Low,68.14
+2023-06-06,Baramulla,Ambri,532,104.19,Early Snow,6,2023,High,134.71
+2025-02-14,Srinagar,Golden Delicious,133,49.72,Rainy,2,2025,High,67.49
+2024-06-22,Baramulla,Ambri,164,89.98,Sunny,6,2024,High,113.91
+2023-03-05,Srinagar,Golden Delicious,385,55.66,Rainy,3,2023,Low,53.41
+2025-05-24,Srinagar,Gala,260,90.06,Sunny,5,2025,High,111.49
+2025-01-04,Srinagar,Gala,506,69.97,Sunny,1,2025,High,80.75
+2025-04-08,Shopian,Gala,475,94.18,Rainy,4,2025,High,112.56
+2024-04-12,Srinagar,Red Delicious,365,104.4,Early Snow,4,2024,High,138.92
+2025-01-10,Shopian,Gala,273,81.42,Cloudy,1,2025,Low,74.27
+2024-08-15,Shopian,Red Delicious,115,103.04,Early Snow,8,2024,Medium,121.87
+2024-07-08,Shopian,Red Delicious,343,124.48,Early Snow,7,2024,Low,132.27
+2024-02-23,Sopore,Golden Delicious,441,66.67,Early Snow,2,2024,Medium,85.05
+2024-04-04,Baramulla,Gala,186,84.44,Sunny,4,2024,High,97.12
+2024-10-31,Pulwama,Red Delicious,452,78.44,Rainy,10,2024,High,95.83
+2024-06-25,Sopore,Golden Delicious,355,82.17,Sunny,6,2024,Low,75.12
+2024-04-19,Srinagar,Gala,303,76.35,Early Snow,4,2024,Low,88.87
+2024-04-16,Pulwama,Golden Delicious,165,69.68,Cloudy,4,2024,Low,69.76
+2023-02-02,Baramulla,Red Delicious,118,85.23,Rainy,2,2023,Low,81.8
+2023-04-14,Srinagar,Red Delicious,99,112.51,Early Snow,4,2023,High,144.84
+2023-09-08,Shopian,Gala,272,70.77,Early Snow,9,2023,Low,79.31
+2025-02-11,Shopian,Golden Delicious,376,61.52,Cloudy,2,2025,Low,59.44
+2024-08-14,Srinagar,Ambri,196,76.78,Rainy,8,2024,Medium,80.34
+2024-11-07,Srinagar,Golden Delicious,331,50.05,Early Snow,11,2024,Medium,64.37
+2023-03-04,Srinagar,Golden Delicious,557,48.51,Early Snow,3,2023,High,71.47
+2023-02-18,Pulwama,Gala,476,76.58,Cloudy,2,2023,High,93.66
+2024-02-23,Sopore,Ambri,600,93.25,Early Snow,2,2024,Low,96.47
+2024-04-29,Sopore,Golden Delicious,197,82.14,Cloudy,4,2024,High,102.13
+2025-04-05,Baramulla,Red Delicious,592,105.66,Early Snow,4,2025,Medium,125.86
+2023-05-18,Baramulla,Golden Delicious,388,65.86,Cloudy,5,2023,Low,68.5
+2024-10-24,Shopian,Gala,598,88.39,Cloudy,10,2024,Low,83.46
+2025-01-11,Sopore,Red Delicious,90,91.44,Cloudy,1,2025,Medium,100.8
+2025-06-13,Shopian,Golden Delicious,263,97.64,Rainy,6,2025,Medium,101.07
+2025-06-09,Pulwama,Ambri,244,91.64,Sunny,6,2025,Low,86.63
+2025-09-12,Shopian,Gala,259,59.24,Rainy,9,2025,High,70.37
+2024-02-11,Sopore,Ambri,527,76.97,Cloudy,2,2024,Medium,79.67
+2024-06-30,Pulwama,Ambri,575,94.72,Cloudy,6,2024,Medium,100.42
+2025-06-22,Baramulla,Gala,530,97.4,Sunny,6,2025,High,114.01
+2025-02-18,Pulwama,Golden Delicious,473,57.87,Cloudy,2,2025,Medium,62.23
+2023-02-16,Srinagar,Golden Delicious,317,49.6,Rainy,2,2023,Low,51.66
+2024-07-20,Srinagar,Gala,250,76.02,Cloudy,7,2024,Low,74.57
+2023-12-04,Sopore,Gala,395,76.33,Rainy,12,2023,Medium,82.81
+2023-09-21,Baramulla,Gala,410,57.31,Early Snow,9,2023,Low,75.94
+2023-06-23,Sopore,Gala,110,89.9,Rainy,6,2023,High,106.79
+2024-06-20,Shopian,Red Delicious,472,115.01,Sunny,6,2024,Low,106.84
+2023-05-21,Sopore,Red Delicious,273,109.9,Rainy,5,2023,Low,107.48
+2024-06-01,Baramulla,Ambri,544,106.36,Sunny,6,2024,High,125.6
+2024-11-06,Baramulla,Red Delicious,471,68.34,Sunny,11,2024,High,85.01
+2023-01-13,Shopian,Ambri,564,85.58,Cloudy,1,2023,Low,83.92
+2025-04-12,Baramulla,Golden Delicious,586,71.62,Sunny,4,2025,Low,64.91
+2023-06-02,Sopore,Golden Delicious,323,92.38,Cloudy,6,2023,Medium,102.77
+2025-03-25,Baramulla,Red Delicious,520,80.1,Cloudy,3,2025,Medium,83.94
+2024-08-01,Sopore,Golden Delicious,132,62.29,Cloudy,8,2024,High,77.64
+2024-10-31,Shopian,Red Delicious,436,95.27,Early Snow,10,2024,Medium,118.3
+2024-07-19,Baramulla,Red Delicious,225,103.58,Sunny,7,2024,High,121.72
+2023-03-26,Baramulla,Gala,147,53.97,Cloudy,3,2023,High,64.87
+2025-07-05,Srinagar,Red Delicious,536,104.73,Rainy,7,2025,Low,104.64
+2023-10-05,Shopian,Red Delicious,83,85.86,Cloudy,10,2023,High,104.41
+2023-07-03,Pulwama,Red Delicious,197,104.87,Rainy,7,2023,High,129.17
+2025-02-09,Baramulla,Red Delicious,296,105.22,Cloudy,2,2025,Low,98.11
+2024-08-03,Baramulla,Ambri,193,71.08,Early Snow,8,2024,High,101.87
+2025-03-20,Shopian,Ambri,497,95.46,Sunny,3,2025,Low,96.45
+2023-08-26,Shopian,Ambri,80,94.67,Early Snow,8,2023,Medium,110.59
+2024-10-11,Pulwama,Gala,414,59.73,Early Snow,10,2024,Low,74.08
+2024-07-20,Baramulla,Gala,439,91.56,Rainy,7,2024,High,111.82
+2023-03-29,Srinagar,Ambri,125,83.53,Rainy,3,2023,High,104.57
+2023-03-26,Pulwama,Golden Delicious,207,61.06,Early Snow,3,2023,High,89.17
+2025-01-27,Baramulla,Ambri,143,73.66,Cloudy,1,2025,Low,71.73
+2023-01-06,Pulwama,Gala,154,74.65,Cloudy,1,2023,Medium,77.2
+2023-05-16,Shopian,Golden Delicious,574,87.95,Early Snow,5,2023,Medium,103.77
+2024-02-22,Shopian,Red Delicious,145,100.23,Sunny,2,2024,Medium,109.07
+2024-09-03,Srinagar,Ambri,348,66.53,Early Snow,9,2024,Low,77.02
+2024-02-28,Baramulla,Red Delicious,583,74.12,Rainy,2,2024,High,92.48
+2023-06-23,Baramulla,Golden Delicious,358,75.16,Rainy,6,2023,Medium,86.65
+2023-10-02,Baramulla,Golden Delicious,495,40.0,Sunny,10,2023,Low,45.0
+2023-10-10,Baramulla,Ambri,419,67.0,Early Snow,10,2023,Low,82.03
+2023-09-15,Sopore,Gala,159,64.24,Rainy,9,2023,Medium,70.08
+2023-05-19,Pulwama,Red Delicious,439,109.86,Early Snow,5,2023,Medium,127.42
+2025-04-03,Pulwama,Gala,189,81.43,Cloudy,4,2025,Medium,87.01
+2023-11-04,Pulwama,Golden Delicious,231,48.59,Early Snow,11,2023,Medium,62.51
+2025-09-14,Baramulla,Ambri,552,66.06,Cloudy,9,2025,High,78.87
+2025-09-17,Srinagar,Golden Delicious,337,49.56,Cloudy,9,2025,Medium,49.99
+2025-04-16,Baramulla,Ambri,254,90.53,Sunny,4,2025,High,110.24
+2024-08-29,Srinagar,Golden Delicious,522,62.52,Sunny,8,2024,High,76.7
+2025-08-23,Sopore,Gala,120,70.56,Cloudy,8,2025,High,91.79
+2025-04-18,Baramulla,Gala,360,73.42,Rainy,4,2025,High,82.84
+2023-09-05,Pulwama,Golden Delicious,125,43.52,Early Snow,9,2023,Medium,59.01
+2024-04-04,Srinagar,Gala,568,76.83,Early Snow,4,2024,High,107.48
+2025-08-03,Baramulla,Red Delicious,599,86.95,Cloudy,8,2025,High,103.3
+2024-08-31,Shopian,Red Delicious,413,89.76,Rainy,8,2024,High,110.84
+2023-06-20,Srinagar,Red Delicious,490,110.2,Early Snow,6,2023,Medium,126.9
+2023-04-19,Shopian,Red Delicious,572,134.77,Cloudy,4,2023,Low,123.08
+2025-02-03,Srinagar,Golden Delicious,450,40.0,Early Snow,2,2025,Medium,54.92
+2024-04-19,Srinagar,Golden Delicious,544,69.64,Cloudy,4,2024,Low,68.41
+2023-04-18,Pulwama,Gala,195,83.07,Sunny,4,2023,Low,80.82
+2023-12-23,Pulwama,Ambri,583,64.99,Early Snow,12,2023,Low,79.82
+2024-05-09,Pulwama,Gala,513,84.34,Sunny,5,2024,Medium,92.69
+2023-11-23,Shopian,Ambri,167,82.74,Sunny,11,2023,High,101.52
+2023-01-24,Pulwama,Red Delicious,299,89.56,Rainy,1,2023,High,109.34
+2024-06-12,Sopore,Golden Delicious,486,85.14,Cloudy,6,2024,High,106.9
+2025-09-08,Baramulla,Golden Delicious,238,41.57,Early Snow,9,2025,High,66.93
+2023-07-10,Baramulla,Gala,252,84.28,Sunny,7,2023,High,106.24
+2024-04-05,Srinagar,Gala,269,79.59,Early Snow,4,2024,Low,94.03
+2023-07-30,Pulwama,Red Delicious,241,104.68,Sunny,7,2023,High,121.09
+2024-01-10,Pulwama,Golden Delicious,318,51.02,Early Snow,1,2024,Low,60.87
+2024-11-17,Baramulla,Ambri,451,71.73,Early Snow,11,2024,High,97.53
+2024-08-24,Shopian,Ambri,226,86.43,Cloudy,8,2024,Medium,85.76
+2025-04-13,Pulwama,Red Delicious,170,101.38,Rainy,4,2025,Medium,99.11
+2023-09-02,Pulwama,Red Delicious,194,62.33,Rainy,9,2023,Medium,69.61
+2024-06-07,Baramulla,Gala,442,91.29,Rainy,6,2024,High,111.26
+2024-03-09,Sopore,Gala,220,67.26,Rainy,3,2024,High,82.21
+2024-05-16,Pulwama,Golden Delicious,511,69.97,Rainy,5,2024,Medium,71.49
+2024-09-26,Shopian,Ambri,189,92.03,Sunny,9,2024,Medium,99.66
+2023-07-19,Baramulla,Gala,553,83.23,Early Snow,7,2023,High,112.8
+2024-03-01,Baramulla,Gala,81,66.67,Rainy,3,2024,Low,58.88
+2025-03-25,Sopore,Ambri,280,83.02,Sunny,3,2025,Medium,85.97
+2024-07-04,Pulwama,Golden Delicious,557,61.99,Early Snow,7,2024,High,87.45
+2024-07-16,Srinagar,Red Delicious,425,119.38,Sunny,7,2024,Medium,126.3
+2024-07-09,Shopian,Gala,154,95.43,Rainy,7,2024,Medium,102.15
+2025-01-23,Sopore,Ambri,319,96.19,Sunny,1,2025,Medium,103.96
+2023-12-23,Shopian,Gala,264,80.48,Sunny,12,2023,Low,75.49
+2025-04-10,Srinagar,Ambri,192,100.59,Early Snow,4,2025,Low,108.71
+2025-03-14,Sopore,Golden Delicious,409,67.16,Sunny,3,2025,High,84.14
+2024-06-29,Pulwama,Golden Delicious,349,78.4,Cloudy,6,2024,High,93.55
+2023-10-24,Srinagar,Ambri,471,75.54,Sunny,10,2023,Low,73.58
+2025-07-29,Shopian,Ambri,185,126.6,Rainy,7,2025,High,148.52
+2023-09-13,Sopore,Ambri,452,88.89,Rainy,9,2023,High,107.82
+2024-05-16,Sopore,Ambri,512,99.79,Early Snow,5,2024,Medium,115.34
+2023-03-19,Shopian,Gala,427,77.44,Cloudy,3,2023,High,95.33
+2024-04-10,Baramulla,Ambri,145,99.18,Sunny,4,2024,High,117.34
+2025-01-18,Baramulla,Ambri,457,74.81,Sunny,1,2025,High,97.46
+2023-08-12,Baramulla,Golden Delicious,380,63.82,Early Snow,8,2023,Medium,82.13
+2025-04-28,Pulwama,Ambri,546,95.3,Rainy,4,2025,High,114.96
+2025-03-18,Pulwama,Red Delicious,520,89.91,Sunny,3,2025,Low,82.85
+2023-01-17,Shopian,Golden Delicious,50,62.94,Early Snow,1,2023,Medium,74.93
+2025-09-08,Baramulla,Golden Delicious,359,43.19,Rainy,9,2025,High,56.61
+2023-06-12,Pulwama,Red Delicious,134,101.13,Cloudy,6,2023,Medium,110.85
+2024-01-16,Sopore,Red Delicious,362,85.19,Early Snow,1,2024,High,110.58
+2025-01-13,Sopore,Gala,147,76.8,Sunny,1,2025,High,96.46
+2023-01-02,Sopore,Gala,281,88.47,Sunny,1,2023,Low,83.25
+2024-06-15,Baramulla,Red Delicious,401,113.63,Sunny,6,2024,High,135.56
+2025-04-16,Shopian,Gala,122,98.62,Rainy,4,2025,Medium,106.27
+2023-08-23,Baramulla,Red Delicious,370,90.22,Sunny,8,2023,Low,81.47
+2024-01-12,Pulwama,Golden Delicious,196,61.81,Early Snow,1,2024,Low,76.77
+2023-03-12,Srinagar,Red Delicious,409,80.0,Rainy,3,2023,Medium,86.19
+2025-01-09,Sopore,Golden Delicious,503,63.95,Early Snow,1,2025,High,91.32
+2025-05-30,Sopore,Red Delicious,176,110.6,Sunny,5,2025,Low,102.53
+2024-08-26,Baramulla,Ambri,193,74.8,Early Snow,8,2024,Medium,95.32
+2023-09-11,Pulwama,Red Delicious,341,79.35,Rainy,9,2023,High,95.14
+2025-03-08,Shopian,Ambri,571,96.17,Rainy,3,2025,High,107.05
+2023-07-13,Baramulla,Ambri,556,104.19,Sunny,7,2023,Low,93.55
+2024-01-31,Shopian,Golden Delicious,122,62.1,Early Snow,1,2024,High,85.06
+2024-06-24,Shopian,Ambri,446,99.64,Cloudy,6,2024,Low,98.16
+2025-05-31,Srinagar,Gala,226,81.26,Cloudy,5,2025,High,99.49
+2025-02-20,Baramulla,Red Delicious,119,84.62,Sunny,2,2025,High,103.74
+2023-01-15,Pulwama,Golden Delicious,457,50.61,Sunny,1,2023,Low,46.7
+2024-06-02,Pulwama,Gala,461,92.97,Early Snow,6,2024,High,122.43
+2023-03-26,Srinagar,Golden Delicious,367,40.0,Cloudy,3,2023,Low,45.0
+2023-03-22,Srinagar,Golden Delicious,384,62.01,Rainy,3,2023,High,78.86
+2024-02-05,Srinagar,Red Delicious,497,82.21,Cloudy,2,2024,High,98.49
+2025-01-17,Sopore,Red Delicious,494,92.43,Rainy,1,2025,Low,94.42
+2023-04-29,Baramulla,Red Delicious,229,108.06,Cloudy,4,2023,High,130.56
+2023-05-03,Shopian,Golden Delicious,558,93.24,Sunny,5,2023,Low,89.63
+2025-09-02,Pulwama,Ambri,179,62.93,Rainy,9,2025,Medium,67.34
+2025-02-06,Pulwama,Red Delicious,489,84.43,Sunny,2,2025,Medium,89.32
+2023-10-06,Srinagar,Red Delicious,128,80.82,Cloudy,10,2023,High,98.1
+2024-05-23,Baramulla,Ambri,220,100.86,Sunny,5,2024,Medium,105.62
+2024-01-12,Sopore,Ambri,168,85.63,Sunny,1,2024,High,97.48
+2023-08-22,Srinagar,Red Delicious,300,92.33,Sunny,8,2023,Low,89.14
+2023-02-17,Baramulla,Ambri,233,82.98,Early Snow,2,2023,Low,82.99
+2025-08-11,Shopian,Gala,304,96.71,Rainy,8,2025,Medium,101.29
+2024-03-02,Pulwama,Ambri,431,83.87,Sunny,3,2024,High,98.33
+2023-05-03,Srinagar,Red Delicious,578,109.9,Rainy,5,2023,Low,100.75
+2023-02-17,Baramulla,Red Delicious,368,80.01,Early Snow,2,2023,Medium,102.75
+2023-12-02,Shopian,Gala,255,78.47,Sunny,12,2023,Medium,84.12
+2023-10-26,Srinagar,Ambri,427,71.96,Rainy,10,2023,Medium,78.45
+2024-08-28,Baramulla,Golden Delicious,56,51.2,Rainy,8,2024,Low,52.17
+2025-08-12,Baramulla,Red Delicious,404,104.23,Rainy,8,2025,High,124.69
+2024-10-13,Shopian,Ambri,435,81.61,Sunny,10,2024,High,102.0
+2025-05-19,Pulwama,Red Delicious,293,113.84,Rainy,5,2025,High,139.48
+2024-03-05,Baramulla,Red Delicious,336,90.11,Rainy,3,2024,High,105.2
+2023-04-06,Shopian,Golden Delicious,431,98.07,Early Snow,4,2023,High,126.34
+2024-04-14,Shopian,Red Delicious,453,122.42,Rainy,4,2024,High,143.52
+2023-03-18,Srinagar,Red Delicious,183,84.49,Early Snow,3,2023,High,115.15
+2023-08-31,Pulwama,Ambri,384,77.57,Cloudy,8,2023,Medium,83.84
+2023-11-22,Baramulla,Ambri,257,77.91,Rainy,11,2023,Low,76.48
+2023-05-20,Srinagar,Red Delicious,218,103.05,Rainy,5,2023,Low,100.64
+2024-04-05,Baramulla,Ambri,598,104.52,Early Snow,4,2024,Low,107.39
+2024-01-02,Sopore,Gala,321,79.78,Cloudy,1,2024,Medium,86.88
+2025-05-22,Shopian,Red Delicious,361,117.62,Rainy,5,2025,High,144.39
+2025-04-26,Srinagar,Red Delicious,201,103.8,Rainy,4,2025,Medium,109.18
+2023-04-04,Sopore,Ambri,100,103.62,Early Snow,4,2023,High,136.21
+2024-11-24,Pulwama,Ambri,464,56.23,Rainy,11,2024,Low,51.29
+2025-05-25,Baramulla,Golden Delicious,154,82.76,Sunny,5,2025,Medium,85.22
+2025-04-03,Sopore,Red Delicious,277,107.07,Sunny,4,2025,Low,94.9
+2023-05-14,Sopore,Gala,136,89.89,Cloudy,5,2023,High,104.4
+2024-08-19,Srinagar,Ambri,116,88.14,Sunny,8,2024,Low,87.36
+2023-07-22,Baramulla,Golden Delicious,175,64.49,Sunny,7,2023,Medium,76.25
+2023-02-13,Baramulla,Red Delicious,493,92.85,Rainy,2,2023,High,110.8
+2025-04-21,Baramulla,Gala,486,65.0,Sunny,4,2025,Medium,76.87
+2023-06-26,Pulwama,Golden Delicious,336,58.88,Rainy,6,2023,Medium,58.94
+2024-04-01,Sopore,Red Delicious,352,123.18,Rainy,4,2024,High,153.98
+2024-05-25,Baramulla,Gala,336,96.07,Sunny,5,2024,Low,93.15
+2024-01-28,Sopore,Gala,588,79.76,Rainy,1,2024,High,99.28
+2023-09-13,Srinagar,Red Delicious,417,81.07,Early Snow,9,2023,High,111.07
+2024-05-06,Srinagar,Gala,564,85.83,Cloudy,5,2024,High,103.52
+2023-11-26,Baramulla,Ambri,376,58.97,Rainy,11,2023,Low,57.23
+2024-09-03,Sopore,Red Delicious,533,71.46,Cloudy,9,2024,Low,69.02
+2024-06-26,Pulwama,Golden Delicious,303,62.09,Rainy,6,2024,Low,57.57
+2024-11-03,Sopore,Ambri,447,76.44,Sunny,11,2024,Low,77.97
+2023-12-30,Sopore,Golden Delicious,375,67.35,Rainy,12,2023,High,77.74
+2025-04-05,Pulwama,Red Delicious,195,97.08,Cloudy,4,2025,High,119.46
+2024-07-30,Sopore,Gala,552,87.14,Cloudy,7,2024,Low,82.75
+2023-02-08,Shopian,Red Delicious,274,104.4,Rainy,2,2023,High,122.15
+2023-01-21,Srinagar,Gala,256,65.84,Sunny,1,2023,Medium,66.84
+2025-04-05,Sopore,Ambri,110,100.19,Rainy,4,2025,Medium,106.15
+2023-01-23,Sopore,Golden Delicious,423,47.26,Sunny,1,2023,High,60.67
+2025-09-10,Shopian,Ambri,153,79.84,Early Snow,9,2025,High,110.47
+2023-12-11,Pulwama,Ambri,497,76.79,Rainy,12,2023,Low,78.2
+2025-03-21,Baramulla,Ambri,415,76.0,Rainy,3,2025,High,91.11
+2023-08-17,Srinagar,Golden Delicious,351,50.98,Early Snow,8,2023,Medium,69.61
+2023-05-11,Sopore,Red Delicious,83,115.39,Early Snow,5,2023,High,149.82
+2023-07-06,Srinagar,Ambri,156,89.38,Rainy,7,2023,High,105.8
+2025-08-17,Baramulla,Golden Delicious,129,40.0,Cloudy,8,2025,High,56.25
+2023-09-01,Pulwama,Ambri,140,55.05,Rainy,9,2023,High,66.23
+2025-04-21,Pulwama,Gala,264,79.25,Sunny,4,2025,Medium,86.93
+2023-09-13,Shopian,Ambri,51,77.64,Cloudy,9,2023,Low,78.62
+2023-02-19,Baramulla,Gala,473,59.61,Early Snow,2,2023,Low,71.49
+2024-05-19,Baramulla,Ambri,540,88.32,Early Snow,5,2024,Low,102.92
+2025-03-18,Srinagar,Golden Delicious,125,40.5,Rainy,3,2025,Medium,46.43
+2025-03-29,Shopian,Ambri,317,95.07,Sunny,3,2025,Medium,101.31
+2025-09-01,Shopian,Red Delicious,434,88.52,Cloudy,9,2025,Low,84.28
+2023-06-14,Shopian,Red Delicious,544,120.35,Cloudy,6,2023,High,142.96
+2024-12-22,Shopian,Gala,494,87.71,Rainy,12,2024,High,112.5
+2023-06-10,Shopian,Red Delicious,244,115.54,Cloudy,6,2023,Low,104.88
+2024-02-24,Srinagar,Ambri,293,74.29,Cloudy,2,2024,Medium,87.03
+2023-04-09,Shopian,Gala,105,93.57,Early Snow,4,2023,Low,106.13
+2024-01-05,Shopian,Gala,541,93.42,Sunny,1,2024,Medium,96.76
+2023-07-24,Shopian,Red Delicious,348,124.55,Rainy,7,2023,Low,121.98
+2025-09-27,Shopian,Gala,457,66.97,Sunny,9,2025,Medium,71.36
+2024-04-27,Baramulla,Ambri,446,90.35,Sunny,4,2024,High,105.86
+2023-07-09,Pulwama,Gala,506,79.81,Cloudy,7,2023,Low,73.16
+2023-02-15,Pulwama,Gala,281,65.27,Early Snow,2,2023,Medium,79.96
+2025-05-07,Pulwama,Red Delicious,149,106.87,Rainy,5,2025,High,123.23
+2023-03-29,Pulwama,Gala,112,67.65,Rainy,3,2023,High,85.3
+2025-05-10,Baramulla,Gala,291,69.05,Early Snow,5,2025,High,97.53
+2024-05-02,Pulwama,Red Delicious,85,114.82,Early Snow,5,2024,High,145.41
+2024-05-29,Srinagar,Golden Delicious,227,83.38,Sunny,5,2024,Medium,89.64
+2025-08-29,Sopore,Golden Delicious,93,54.36,Rainy,8,2025,Low,53.76
+2024-03-09,Shopian,Gala,201,84.47,Rainy,3,2024,High,102.37
+2025-05-04,Srinagar,Ambri,118,99.31,Cloudy,5,2025,High,116.44
+2023-03-31,Baramulla,Gala,582,66.35,Cloudy,3,2023,Medium,67.11
+2024-04-14,Shopian,Gala,203,99.11,Sunny,4,2024,Medium,101.4
+2023-06-01,Srinagar,Red Delicious,153,99.12,Sunny,6,2023,High,122.7
+2025-03-15,Pulwama,Ambri,442,83.73,Early Snow,3,2025,Medium,102.56
+2024-11-01,Baramulla,Gala,332,46.26,Sunny,11,2024,Low,45.68
+2024-02-17,Sopore,Gala,389,84.7,Sunny,2,2024,Medium,90.13
+2024-12-08,Sopore,Red Delicious,431,113.55,Early Snow,12,2024,Medium,131.73
+2023-01-21,Pulwama,Ambri,553,76.54,Cloudy,1,2023,Medium,80.61
+2025-05-28,Shopian,Golden Delicious,503,86.07,Rainy,5,2025,Medium,90.61
+2025-03-03,Pulwama,Ambri,141,80.66,Early Snow,3,2025,High,112.63
+2023-07-12,Baramulla,Golden Delicious,546,63.71,Early Snow,7,2023,High,86.27
+2025-02-16,Srinagar,Ambri,212,60.31,Sunny,2,2025,High,75.88
+2023-03-09,Pulwama,Gala,79,56.17,Rainy,3,2023,High,63.14
+2023-06-27,Sopore,Golden Delicious,83,83.11,Sunny,6,2023,Low,87.28
+2024-04-12,Shopian,Ambri,427,109.95,Rainy,4,2024,Medium,117.47
+2025-04-23,Baramulla,Gala,81,85.65,Sunny,4,2025,High,103.2
+2023-09-05,Pulwama,Gala,535,62.35,Early Snow,9,2023,Low,72.24
+2024-08-23,Srinagar,Ambri,314,77.14,Cloudy,8,2024,Low,75.39
+2025-02-05,Shopian,Ambri,100,84.66,Sunny,2,2025,Medium,92.64
+2023-06-16,Srinagar,Golden Delicious,280,68.6,Rainy,6,2023,High,81.62
+2024-11-24,Sopore,Ambri,70,79.29,Early Snow,11,2024,High,105.49
+2025-06-04,Shopian,Gala,227,100.23,Rainy,6,2025,High,120.24
+2024-09-07,Shopian,Golden Delicious,362,63.69,Cloudy,9,2024,High,79.67
+2024-12-30,Pulwama,Gala,520,64.8,Early Snow,12,2024,Medium,84.25
+2023-09-16,Sopore,Gala,583,76.12,Cloudy,9,2023,High,94.21
+2025-04-24,Srinagar,Gala,573,85.08,Sunny,4,2025,Low,77.64
+2024-11-09,Pulwama,Ambri,160,56.48,Cloudy,11,2024,High,69.04
+2024-05-08,Shopian,Ambri,382,105.12,Cloudy,5,2024,High,125.33
+2025-06-01,Pulwama,Ambri,203,95.45,Cloudy,6,2025,Low,92.49
+2024-06-13,Sopore,Red Delicious,377,114.44,Early Snow,6,2024,High,150.07
+2024-11-28,Sopore,Red Delicious,315,85.52,Early Snow,11,2024,Medium,96.59
+2025-07-17,Baramulla,Gala,86,77.49,Early Snow,7,2025,High,105.68
+2024-08-20,Srinagar,Golden Delicious,277,40.32,Cloudy,8,2024,High,53.17
+2024-12-03,Srinagar,Gala,357,77.25,Cloudy,12,2024,High,97.49
+2025-05-15,Sopore,Golden Delicious,532,78.29,Cloudy,5,2025,Low,79.93
+2023-05-12,Pulwama,Golden Delicious,141,71.19,Cloudy,5,2023,High,85.86
+2023-08-16,Pulwama,Golden Delicious,389,45.09,Cloudy,8,2023,Medium,49.18
+2024-01-16,Pulwama,Ambri,531,71.89,Early Snow,1,2024,Low,82.21
+2023-02-24,Srinagar,Red Delicious,562,86.28,Early Snow,2,2023,Low,94.66
+2023-05-03,Baramulla,Ambri,204,98.5,Early Snow,5,2023,Low,109.22
+2023-05-21,Sopore,Ambri,518,112.6,Early Snow,5,2023,High,142.04
+2023-05-27,Pulwama,Golden Delicious,390,49.57,Sunny,5,2023,Medium,57.37
+2024-10-08,Sopore,Ambri,512,64.06,Sunny,10,2024,Low,61.98
+2023-10-08,Sopore,Golden Delicious,140,40.64,Rainy,10,2023,Medium,45.0
+2023-05-13,Srinagar,Gala,489,89.33,Early Snow,5,2023,Medium,108.61
+2025-09-15,Baramulla,Gala,596,50.39,Sunny,9,2025,Low,45.0
+2023-07-24,Pulwama,Red Delicious,245,100.63,Cloudy,7,2023,High,121.9
+2023-01-19,Shopian,Golden Delicious,402,53.17,Rainy,1,2023,High,66.7
+2023-11-16,Sopore,Red Delicious,363,84.88,Early Snow,11,2023,High,116.35
+2023-06-21,Shopian,Red Delicious,516,120.96,Cloudy,6,2023,Medium,123.04
+2025-01-15,Srinagar,Ambri,187,84.57,Early Snow,1,2025,High,113.78
+2023-12-17,Baramulla,Ambri,463,74.78,Rainy,12,2023,Low,69.5
+2023-01-20,Sopore,Golden Delicious,72,56.45,Rainy,1,2023,Low,53.15
+2024-08-26,Srinagar,Golden Delicious,88,48.62,Sunny,8,2024,Medium,58.76
+2024-01-20,Pulwama,Red Delicious,160,74.02,Sunny,1,2024,High,85.28
+2024-10-31,Shopian,Red Delicious,504,101.77,Sunny,10,2024,Medium,106.14
+2024-01-25,Shopian,Ambri,206,84.65,Early Snow,1,2024,High,117.47
+2023-07-30,Shopian,Ambri,153,105.16,Early Snow,7,2023,High,143.41
+2024-11-09,Srinagar,Ambri,157,70.42,Rainy,11,2024,Medium,73.96
+2024-06-07,Srinagar,Red Delicious,158,122.26,Cloudy,6,2024,Low,113.22
+2024-05-24,Sopore,Golden Delicious,256,85.94,Cloudy,5,2024,High,104.73
+2024-01-02,Baramulla,Ambri,558,85.41,Rainy,1,2024,Low,86.55
+2025-07-21,Sopore,Gala,52,95.26,Cloudy,7,2025,Low,88.47
+2023-01-14,Shopian,Red Delicious,142,103.68,Early Snow,1,2023,Low,108.28
+2025-03-09,Srinagar,Red Delicious,286,101.11,Sunny,3,2025,Medium,106.52
+2024-04-12,Pulwama,Ambri,152,92.08,Early Snow,4,2024,Low,100.43
+2025-04-12,Sopore,Red Delicious,370,104.22,Cloudy,4,2025,Medium,106.31
+2024-03-12,Shopian,Red Delicious,191,109.6,Sunny,3,2024,Low,101.67
+2024-11-10,Sopore,Ambri,324,66.62,Cloudy,11,2024,Medium,73.23
+2025-06-18,Shopian,Ambri,166,119.49,Cloudy,6,2025,Low,114.7
+2024-02-15,Baramulla,Gala,539,72.97,Cloudy,2,2024,Medium,75.7
+2025-03-30,Baramulla,Golden Delicious,110,40.0,Sunny,3,2025,Low,45.5
+2025-08-23,Sopore,Red Delicious,544,92.42,Early Snow,8,2025,High,122.53
+2025-04-01,Srinagar,Gala,438,95.63,Rainy,4,2025,High,116.64
+2025-03-08,Pulwama,Red Delicious,549,88.65,Rainy,3,2025,Medium,100.15
+2023-04-26,Baramulla,Gala,317,79.85,Sunny,4,2023,Low,79.65
+2024-11-01,Pulwama,Red Delicious,396,75.46,Rainy,11,2024,High,92.58
+2024-06-15,Srinagar,Red Delicious,304,117.23,Early Snow,6,2024,High,153.34
+2024-05-08,Pulwama,Gala,105,89.31,Rainy,5,2024,High,110.92
+2023-01-12,Sopore,Gala,126,72.08,Early Snow,1,2023,Low,79.35
+2025-02-08,Baramulla,Ambri,334,66.64,Rainy,2,2025,Medium,65.74
+2023-02-21,Srinagar,Golden Delicious,290,66.45,Early Snow,2,2023,Medium,80.14
+2023-03-22,Baramulla,Gala,560,63.23,Early Snow,3,2023,Low,73.08
+2024-04-02,Pulwama,Red Delicious,68,107.46,Early Snow,4,2024,High,143.03
+2023-04-16,Baramulla,Gala,50,91.88,Sunny,4,2023,High,108.91
+2025-04-25,Shopian,Ambri,517,108.66,Rainy,4,2025,High,130.81
+2025-08-31,Pulwama,Ambri,515,73.01,Sunny,8,2025,Low,75.53
+2023-12-06,Srinagar,Gala,513,68.93,Cloudy,12,2023,High,86.47
+2023-04-27,Shopian,Golden Delicious,413,90.3,Sunny,4,2023,Medium,98.82
+2025-04-29,Pulwama,Ambri,218,96.45,Sunny,4,2025,Low,87.91
+2024-05-19,Sopore,Gala,250,98.2,Sunny,5,2024,Medium,101.25
+2023-07-12,Shopian,Gala,245,95.77,Rainy,7,2023,Medium,102.53
+2025-01-03,Pulwama,Red Delicious,176,94.91,Early Snow,1,2025,Low,102.48
+2025-03-01,Baramulla,Gala,54,67.47,Rainy,3,2025,Medium,77.58
+2024-06-27,Shopian,Gala,231,101.93,Early Snow,6,2024,High,142.02
+2024-12-09,Srinagar,Golden Delicious,446,54.52,Rainy,12,2024,Low,48.79
+2024-11-04,Srinagar,Ambri,304,71.03,Early Snow,11,2024,Medium,89.17
+2023-10-08,Baramulla,Ambri,186,75.32,Cloudy,10,2023,Medium,82.34
+2023-05-22,Baramulla,Ambri,272,93.89,Cloudy,5,2023,High,109.3
+2023-07-25,Sopore,Ambri,185,103.33,Cloudy,7,2023,High,121.28
+2024-12-28,Sopore,Ambri,541,80.36,Sunny,12,2024,Medium,87.13
+2024-08-19,Srinagar,Gala,63,78.36,Cloudy,8,2024,Medium,84.54
+2024-06-19,Shopian,Red Delicious,104,110.43,Early Snow,6,2024,Low,117.72
+2024-11-17,Shopian,Golden Delicious,343,64.57,Cloudy,11,2024,Low,61.28
+2024-11-30,Pulwama,Golden Delicious,352,40.0,Sunny,11,2024,High,51.04
+2023-07-28,Srinagar,Red Delicious,154,98.72,Cloudy,7,2023,Medium,105.66
+2024-09-22,Srinagar,Golden Delicious,573,40.0,Early Snow,9,2024,Low,54.26
+2025-03-14,Pulwama,Red Delicious,476,77.9,Early Snow,3,2025,Medium,93.59
+2025-09-06,Pulwama,Red Delicious,307,80.78,Sunny,9,2025,High,96.78
+2023-07-27,Srinagar,Gala,426,98.82,Rainy,7,2023,High,117.44
+2025-02-12,Srinagar,Golden Delicious,509,51.8,Rainy,2,2025,Medium,59.6
+2023-07-01,Shopian,Golden Delicious,576,73.65,Rainy,7,2023,High,84.42
+2023-05-03,Baramulla,Red Delicious,320,92.79,Early Snow,5,2023,Medium,113.58
+2023-05-14,Sopore,Ambri,527,100.59,Sunny,5,2023,Medium,113.26
+2024-12-27,Sopore,Red Delicious,102,90.49,Rainy,12,2024,Medium,96.04
+2025-03-03,Srinagar,Ambri,416,87.34,Early Snow,3,2025,High,123.46
+2023-03-16,Pulwama,Golden Delicious,119,66.49,Rainy,3,2023,High,85.09
+2025-03-16,Srinagar,Golden Delicious,599,58.19,Early Snow,3,2025,High,85.7
+2024-02-18,Shopian,Ambri,389,96.23,Rainy,2,2024,Low,89.95
+2023-12-06,Pulwama,Ambri,593,68.45,Rainy,12,2023,High,83.71
+2024-05-01,Srinagar,Red Delicious,404,103.64,Sunny,5,2024,High,122.83
+2024-04-01,Sopore,Golden Delicious,378,85.57,Sunny,4,2024,High,106.27
+2024-01-26,Shopian,Gala,339,80.71,Cloudy,1,2024,High,102.25
+2023-01-26,Srinagar,Ambri,94,65.87,Early Snow,1,2023,Medium,82.29
+2023-10-31,Sopore,Ambri,221,69.27,Sunny,10,2023,Low,61.74
+2025-09-21,Srinagar,Red Delicious,268,74.34,Sunny,9,2025,Low,71.54
+2025-06-04,Baramulla,Red Delicious,495,117.11,Rainy,6,2025,High,141.57
+2024-10-24,Shopian,Golden Delicious,389,46.81,Sunny,10,2024,Medium,57.37
+2023-02-08,Shopian,Red Delicious,307,109.77,Sunny,2,2023,Low,105.54
+2024-07-25,Shopian,Golden Delicious,447,83.19,Cloudy,7,2024,Medium,85.31
+2024-04-06,Baramulla,Gala,448,82.02,Cloudy,4,2024,Low,82.08
+2024-11-20,Shopian,Red Delicious,96,105.08,Sunny,11,2024,High,130.47
+2024-12-18,Shopian,Ambri,358,86.09,Sunny,12,2024,Medium,87.73
+2024-09-13,Shopian,Ambri,454,81.13,Early Snow,9,2024,Medium,92.82
+2025-04-21,Shopian,Gala,275,102.59,Rainy,4,2025,High,122.54
+2023-05-20,Baramulla,Ambri,432,91.27,Rainy,5,2023,Medium,91.49
+2025-09-07,Shopian,Golden Delicious,55,59.11,Sunny,9,2025,Low,56.6
+2024-08-09,Srinagar,Gala,265,55.64,Sunny,8,2024,Medium,52.02
+2025-02-05,Pulwama,Golden Delicious,574,49.78,Early Snow,2,2025,High,79.56
+2023-05-26,Sopore,Golden Delicious,308,93.29,Rainy,5,2023,High,110.91
+2023-07-18,Shopian,Golden Delicious,522,80.18,Sunny,7,2023,High,98.61
+2024-10-22,Srinagar,Red Delicious,118,67.01,Cloudy,10,2024,High,82.97
+2023-09-14,Shopian,Golden Delicious,415,61.13,Early Snow,9,2023,Medium,81.81
+2023-05-12,Sopore,Red Delicious,121,114.2,Cloudy,5,2023,High,135.72
+2025-07-10,Sopore,Ambri,386,97.98,Early Snow,7,2025,Medium,112.5
+2024-09-23,Pulwama,Golden Delicious,488,40.0,Cloudy,9,2024,Medium,46.1
+2023-06-22,Shopian,Ambri,496,117.31,Rainy,6,2023,Low,108.17
+2023-10-11,Pulwama,Golden Delicious,523,51.94,Cloudy,10,2023,Medium,56.13
+2024-04-01,Pulwama,Ambri,161,94.83,Early Snow,4,2024,High,123.81
+2023-06-29,Srinagar,Red Delicious,251,85.61,Cloudy,6,2023,Low,84.7
+2023-09-27,Shopian,Red Delicious,81,95.89,Sunny,9,2023,High,114.43
+2025-04-12,Srinagar,Gala,316,85.54,Rainy,4,2025,Low,83.53
+2024-07-10,Srinagar,Gala,451,72.5,Rainy,7,2024,Medium,75.91
+2023-08-17,Srinagar,Ambri,563,81.35,Rainy,8,2023,Medium,82.59
+2024-06-06,Shopian,Gala,60,102.35,Cloudy,6,2024,High,118.63
+2024-11-09,Sopore,Golden Delicious,213,53.73,Rainy,11,2024,Medium,58.62
+2023-07-03,Srinagar,Golden Delicious,91,57.08,Early Snow,7,2023,Medium,77.57
+2023-08-13,Baramulla,Golden Delicious,428,44.12,Sunny,8,2023,Medium,46.69
+2023-08-28,Shopian,Golden Delicious,530,66.6,Cloudy,8,2023,Medium,75.05
+2025-07-28,Baramulla,Red Delicious,381,96.87,Sunny,7,2025,High,116.59
+2023-04-16,Srinagar,Ambri,228,98.43,Cloudy,4,2023,High,120.27
+2024-01-21,Baramulla,Ambri,307,76.41,Sunny,1,2024,High,91.77
+2024-01-21,Sopore,Gala,548,68.38,Cloudy,1,2024,Medium,73.64
+2025-03-22,Baramulla,Red Delicious,219,76.42,Rainy,3,2025,Medium,72.66
+2023-08-24,Shopian,Ambri,241,93.49,Rainy,8,2023,Low,91.85
+2023-06-11,Pulwama,Red Delicious,388,86.1,Rainy,6,2023,Medium,88.07
+2025-01-07,Shopian,Gala,265,84.95,Early Snow,1,2025,Medium,108.12
+2024-08-27,Sopore,Gala,94,75.17,Sunny,8,2024,Low,70.47
+2023-05-11,Srinagar,Golden Delicious,574,68.54,Rainy,5,2023,High,87.95
+2023-02-10,Srinagar,Golden Delicious,314,44.83,Sunny,2,2023,Low,45.0
+2025-08-02,Sopore,Gala,340,71.14,Sunny,8,2025,High,83.95
+2025-08-27,Shopian,Golden Delicious,532,65.98,Early Snow,8,2025,High,97.75
+2025-06-07,Baramulla,Golden Delicious,196,72.58,Rainy,6,2025,Medium,76.82
+2025-03-24,Srinagar,Golden Delicious,400,47.67,Cloudy,3,2025,Low,45.0
+2025-08-02,Baramulla,Red Delicious,444,92.06,Rainy,8,2025,Medium,96.83
+2023-05-16,Shopian,Red Delicious,566,118.56,Rainy,5,2023,High,150.92
+2024-12-01,Baramulla,Golden Delicious,537,52.39,Sunny,12,2024,Low,49.9
+2025-07-12,Srinagar,Red Delicious,543,101.59,Sunny,7,2025,Low,99.88
+2024-11-06,Sopore,Red Delicious,480,85.91,Early Snow,11,2024,High,111.48
+2024-01-15,Shopian,Gala,440,87.35,Rainy,1,2024,Medium,90.35
+2023-12-25,Srinagar,Red Delicious,310,99.99,Early Snow,12,2023,Low,110.23
+2024-05-03,Sopore,Red Delicious,468,111.42,Cloudy,5,2024,High,136.98
+2023-09-21,Sopore,Red Delicious,585,85.54,Sunny,9,2023,High,105.93
+2023-05-01,Srinagar,Red Delicious,260,108.88,Early Snow,5,2023,High,139.67
+2024-12-05,Pulwama,Gala,208,59.85,Cloudy,12,2024,Low,61.95
+2024-03-12,Srinagar,Ambri,483,72.32,Cloudy,3,2024,High,86.96
+2024-08-01,Pulwama,Ambri,473,67.36,Early Snow,8,2024,Low,78.89
+2024-07-19,Srinagar,Gala,545,101.5,Rainy,7,2024,Medium,103.3
+2023-09-17,Pulwama,Ambri,191,65.19,Early Snow,9,2023,High,96.21
+2025-05-25,Shopian,Golden Delicious,215,84.36,Early Snow,5,2025,High,115.37
+2023-04-13,Sopore,Gala,103,86.5,Cloudy,4,2023,High,105.76
+2023-06-14,Baramulla,Red Delicious,532,103.5,Sunny,6,2023,Low,101.11
+2025-08-06,Srinagar,Gala,319,74.5,Sunny,8,2025,Low,79.82
+2023-08-16,Pulwama,Red Delicious,443,89.64,Sunny,8,2023,High,109.06
+2025-08-11,Baramulla,Ambri,556,76.56,Sunny,8,2025,Low,72.84
+2024-03-25,Shopian,Golden Delicious,84,67.71,Cloudy,3,2024,Low,65.05
+2025-03-13,Srinagar,Golden Delicious,86,51.35,Rainy,3,2025,High,68.01
+2024-01-04,Sopore,Red Delicious,332,86.95,Rainy,1,2024,Low,86.67
+2025-03-09,Baramulla,Ambri,255,85.54,Early Snow,3,2025,Medium,102.19
+2024-06-14,Shopian,Red Delicious,341,103.03,Sunny,6,2024,High,121.66
+2025-01-13,Srinagar,Ambri,281,85.38,Cloudy,1,2025,Medium,90.31
+2024-09-12,Sopore,Gala,54,57.01,Early Snow,9,2024,High,81.05
+2023-09-25,Sopore,Gala,124,71.72,Sunny,9,2023,High,89.12
+2024-05-30,Pulwama,Ambri,313,93.09,Sunny,5,2024,High,110.95
+2025-06-16,Srinagar,Ambri,545,91.87,Early Snow,6,2025,Medium,106.1
+2025-02-27,Sopore,Ambri,521,97.92,Early Snow,2,2025,High,128.64
+2025-07-07,Srinagar,Red Delicious,314,114.74,Early Snow,7,2025,Low,124.83
+2023-03-11,Baramulla,Golden Delicious,472,57.99,Rainy,3,2023,Medium,61.7
+2025-09-05,Pulwama,Red Delicious,344,78.23,Cloudy,9,2025,Low,75.33
+2023-04-06,Baramulla,Ambri,232,87.77,Sunny,4,2023,High,106.91
+2024-05-02,Pulwama,Ambri,325,85.57,Rainy,5,2024,High,106.97
+2023-07-07,Sopore,Gala,297,91.28,Rainy,7,2023,Low,87.76
+2025-06-12,Pulwama,Golden Delicious,305,72.27,Rainy,6,2025,Low,69.27
+2025-05-06,Srinagar,Ambri,172,99.69,Rainy,5,2025,Low,93.3
+2025-07-31,Shopian,Gala,93,106.97,Sunny,7,2025,High,123.98
+2025-05-18,Baramulla,Ambri,331,96.01,Cloudy,5,2025,Medium,106.83
+2024-05-17,Sopore,Ambri,181,97.0,Early Snow,5,2024,Low,102.27
+2023-02-25,Srinagar,Gala,83,69.11,Early Snow,2,2023,High,97.02
+2024-05-29,Pulwama,Gala,173,87.81,Rainy,5,2024,Medium,94.28
+2024-12-16,Srinagar,Gala,58,70.08,Cloudy,12,2024,High,88.92
+2023-01-13,Sopore,Gala,420,78.28,Sunny,1,2023,Medium,82.56
+2024-09-19,Pulwama,Golden Delicious,325,45.38,Cloudy,9,2024,Low,51.54
+2024-04-27,Srinagar,Ambri,560,93.94,Cloudy,4,2024,Low,86.62
+2024-03-10,Sopore,Gala,460,83.86,Cloudy,3,2024,Medium,88.5
+2023-10-14,Baramulla,Golden Delicious,284,40.0,Rainy,10,2023,High,53.54
+2025-04-13,Shopian,Ambri,492,105.72,Rainy,4,2025,High,126.31
+2025-05-26,Baramulla,Golden Delicious,203,72.66,Rainy,5,2025,High,89.13
+2024-04-29,Shopian,Golden Delicious,187,90.68,Early Snow,4,2024,Medium,106.37
+2025-07-03,Srinagar,Ambri,306,99.1,Early Snow,7,2025,Medium,115.32
+2024-07-29,Srinagar,Red Delicious,217,110.91,Early Snow,7,2024,Low,118.67
+2023-03-03,Sopore,Ambri,148,77.52,Early Snow,3,2023,High,109.41
+2024-04-05,Pulwama,Ambri,313,90.71,Cloudy,4,2024,Medium,98.13
+2023-12-19,Shopian,Gala,253,82.94,Sunny,12,2023,Medium,93.45
+2024-08-13,Srinagar,Golden Delicious,382,48.21,Cloudy,8,2024,Medium,52.16
+2024-11-20,Srinagar,Gala,440,54.84,Early Snow,11,2024,Low,65.45
+2024-09-20,Pulwama,Gala,395,61.4,Rainy,9,2024,Low,55.41
+2024-03-07,Srinagar,Gala,215,56.57,Sunny,3,2024,Low,52.71
+2023-12-18,Sopore,Ambri,348,92.6,Cloudy,12,2023,High,116.62
+2024-12-28,Pulwama,Gala,421,64.16,Cloudy,12,2024,Medium,68.65
+2025-02-04,Srinagar,Gala,238,65.56,Early Snow,2,2025,Low,79.49
+2025-05-24,Shopian,Golden Delicious,307,77.58,Rainy,5,2025,High,94.93
+2025-08-21,Shopian,Golden Delicious,155,72.8,Rainy,8,2025,Medium,79.3
+2023-04-08,Shopian,Gala,456,101.52,Sunny,4,2023,Low,99.37
+2024-06-20,Shopian,Red Delicious,209,98.37,Cloudy,6,2024,High,120.16
+2023-03-28,Baramulla,Ambri,340,69.77,Rainy,3,2023,Low,62.3
+2024-03-29,Sopore,Golden Delicious,85,64.09,Rainy,3,2024,Low,66.8
+2024-11-10,Pulwama,Ambri,328,63.9,Early Snow,11,2024,Medium,83.76
+2024-07-15,Baramulla,Golden Delicious,517,82.9,Rainy,7,2024,High,104.28
+2024-10-08,Srinagar,Gala,543,68.12,Cloudy,10,2024,Medium,75.35
+2024-07-06,Sopore,Red Delicious,424,115.6,Early Snow,7,2024,Medium,127.79
+2024-02-27,Pulwama,Golden Delicious,50,48.03,Cloudy,2,2024,Low,45.7
+2024-06-19,Sopore,Ambri,597,122.37,Cloudy,6,2024,Medium,126.84
+2023-01-09,Baramulla,Gala,490,65.99,Cloudy,1,2023,Low,66.05
+2025-03-28,Pulwama,Golden Delicious,432,50.35,Sunny,3,2025,High,67.99
+2023-07-13,Baramulla,Gala,217,80.02,Early Snow,7,2023,Low,89.6
+2025-01-02,Baramulla,Gala,131,59.06,Rainy,1,2025,Medium,60.1
+2024-03-08,Sopore,Ambri,594,80.11,Cloudy,3,2024,High,97.02
+2025-04-08,Pulwama,Gala,236,81.57,Rainy,4,2025,Low,76.34
+2023-05-20,Pulwama,Red Delicious,513,93.75,Early Snow,5,2023,High,124.56
+2023-10-06,Srinagar,Gala,69,42.96,Rainy,10,2023,Medium,50.24
+2023-06-05,Shopian,Red Delicious,338,120.66,Rainy,6,2023,Low,109.22
+2023-10-03,Sopore,Gala,142,62.53,Sunny,10,2023,Low,59.02
+2023-06-04,Shopian,Gala,480,102.55,Rainy,6,2023,Medium,111.57
+2023-11-16,Baramulla,Ambri,82,50.0,Early Snow,11,2023,High,74.85
+2023-12-05,Shopian,Golden Delicious,451,63.72,Sunny,12,2023,Medium,70.73
+2023-03-15,Srinagar,Gala,306,66.71,Rainy,3,2023,Low,62.78
+2025-04-16,Baramulla,Red Delicious,304,102.45,Sunny,4,2025,High,120.43
+2024-01-30,Baramulla,Golden Delicious,521,58.61,Sunny,1,2024,Low,57.81
+2025-01-22,Shopian,Golden Delicious,369,80.21,Early Snow,1,2025,Medium,97.03
+2025-08-16,Pulwama,Golden Delicious,583,44.33,Sunny,8,2025,High,51.44
+2023-05-06,Pulwama,Gala,419,70.57,Cloudy,5,2023,Low,63.76
+2025-06-27,Shopian,Golden Delicious,494,87.14,Sunny,6,2025,Low,84.95
+2023-11-29,Shopian,Golden Delicious,172,42.35,Cloudy,11,2023,High,56.39
+2024-02-10,Sopore,Red Delicious,536,91.14,Sunny,2,2024,High,110.25
+2024-12-05,Srinagar,Golden Delicious,304,62.9,Cloudy,12,2024,Low,64.3
+2023-06-11,Baramulla,Red Delicious,111,102.85,Cloudy,6,2023,High,120.6
+2023-03-03,Pulwama,Golden Delicious,549,40.0,Sunny,3,2023,Low,45.0
+2023-08-27,Pulwama,Ambri,247,73.31,Early Snow,8,2023,High,98.34
+2023-01-22,Baramulla,Ambri,90,73.95,Rainy,1,2023,Medium,79.18
+2024-05-11,Baramulla,Ambri,241,93.2,Early Snow,5,2024,Low,98.93
+2024-07-10,Pulwama,Ambri,214,96.35,Early Snow,7,2024,Medium,114.68
+2023-03-12,Srinagar,Golden Delicious,319,41.28,Early Snow,3,2023,Medium,62.51
+2024-07-08,Pulwama,Gala,568,84.21,Sunny,7,2024,High,101.9
+2024-01-24,Sopore,Red Delicious,294,100.67,Cloudy,1,2024,High,121.47
+2023-11-25,Shopian,Gala,559,77.63,Rainy,11,2023,High,95.14
+2025-02-23,Srinagar,Golden Delicious,469,45.1,Cloudy,2,2025,Medium,51.18
+2024-10-18,Pulwama,Red Delicious,118,65.85,Sunny,10,2024,High,81.05
+2023-02-14,Sopore,Golden Delicious,159,59.73,Sunny,2,2023,Low,58.13
+2024-05-12,Sopore,Red Delicious,447,113.97,Sunny,5,2024,High,130.42
+2024-11-04,Baramulla,Ambri,276,60.61,Sunny,11,2024,Medium,65.89
+2024-09-12,Shopian,Red Delicious,553,91.28,Rainy,9,2024,High,106.89
+2025-08-08,Shopian,Gala,475,90.13,Sunny,8,2025,Medium,92.53
+2025-04-21,Pulwama,Red Delicious,91,112.76,Cloudy,4,2025,High,135.96
+2025-01-21,Shopian,Ambri,581,84.83,Sunny,1,2025,Low,86.67
+2023-04-10,Shopian,Golden Delicious,247,75.45,Early Snow,4,2023,Low,87.66
+2024-06-22,Sopore,Golden Delicious,158,88.0,Early Snow,6,2024,High,116.19
+2025-02-23,Srinagar,Ambri,487,86.14,Early Snow,2,2025,High,115.31
+2025-06-23,Shopian,Golden Delicious,461,87.31,Rainy,6,2025,High,106.19
+2024-05-31,Pulwama,Golden Delicious,372,68.93,Early Snow,5,2024,Medium,88.36
+2024-07-17,Pulwama,Ambri,490,101.35,Early Snow,7,2024,High,128.31
+2025-04-25,Pulwama,Golden Delicious,310,80.43,Rainy,4,2025,Medium,80.44
+2024-01-04,Baramulla,Gala,85,73.26,Early Snow,1,2024,Low,86.31
+2023-10-19,Srinagar,Red Delicious,56,66.27,Rainy,10,2023,Medium,70.04
+2023-11-04,Sopore,Golden Delicious,332,41.15,Cloudy,11,2023,Low,45.0
+2025-07-30,Srinagar,Golden Delicious,521,67.54,Sunny,7,2025,Low,68.12
+2023-12-31,Sopore,Golden Delicious,305,70.48,Cloudy,12,2023,Medium,79.67
+2023-08-27,Pulwama,Ambri,459,70.5,Sunny,8,2023,High,85.45
+2024-08-05,Sopore,Red Delicious,227,81.53,Cloudy,8,2024,Medium,84.11
+2024-05-14,Srinagar,Red Delicious,440,112.72,Cloudy,5,2024,Low,111.29
+2023-03-22,Shopian,Ambri,476,80.13,Cloudy,3,2023,Medium,83.35
+2025-08-10,Shopian,Golden Delicious,441,64.79,Sunny,8,2025,High,80.35
+2023-02-25,Pulwama,Red Delicious,203,78.52,Cloudy,2,2023,High,96.57
+2023-12-01,Srinagar,Golden Delicious,452,46.21,Rainy,12,2023,Low,46.55
+2025-09-21,Baramulla,Red Delicious,346,79.37,Rainy,9,2025,Medium,84.39
+2025-03-16,Baramulla,Golden Delicious,134,46.51,Rainy,3,2025,Medium,51.18
+2024-05-02,Srinagar,Red Delicious,137,104.29,Early Snow,5,2024,Medium,120.18
+2024-02-13,Srinagar,Gala,542,62.93,Rainy,2,2024,Low,66.43
+2024-07-26,Sopore,Gala,250,99.49,Early Snow,7,2024,High,130.53
+2024-07-28,Srinagar,Golden Delicious,322,75.58,Rainy,7,2024,Low,72.02
+2025-03-06,Baramulla,Ambri,473,84.38,Sunny,3,2025,Low,82.05
+2024-03-09,Pulwama,Ambri,402,74.14,Rainy,3,2024,Medium,80.48
+2024-08-31,Shopian,Ambri,502,77.43,Rainy,8,2024,Medium,79.05
+2024-09-30,Sopore,Gala,254,55.45,Sunny,9,2024,Low,55.33
+2024-12-02,Pulwama,Golden Delicious,105,63.86,Sunny,12,2024,Low,69.17
+2023-09-06,Srinagar,Golden Delicious,401,45.1,Cloudy,9,2023,Low,47.09
+2024-12-11,Shopian,Ambri,73,75.59,Early Snow,12,2024,Medium,90.96
+2023-12-06,Sopore,Golden Delicious,585,53.7,Rainy,12,2023,High,64.89
+2025-02-07,Pulwama,Gala,68,63.65,Rainy,2,2025,High,76.78
+2024-01-21,Srinagar,Red Delicious,111,69.17,Cloudy,1,2024,Low,69.5
+2023-10-18,Sopore,Ambri,58,66.42,Sunny,10,2023,Medium,72.14
+2023-03-10,Baramulla,Ambri,69,91.59,Cloudy,3,2023,Low,84.67
+2023-10-27,Baramulla,Golden Delicious,151,40.0,Early Snow,10,2023,High,62.14
+2025-07-14,Pulwama,Gala,253,93.81,Sunny,7,2025,Low,95.3
+2024-05-27,Baramulla,Red Delicious,592,95.16,Sunny,5,2024,Low,92.13
+2023-11-09,Pulwama,Gala,210,51.28,Early Snow,11,2023,High,75.65
+2023-01-19,Pulwama,Ambri,359,96.15,Cloudy,1,2023,High,111.06
+2023-08-30,Srinagar,Ambri,313,77.03,Sunny,8,2023,High,94.99
+2025-06-18,Baramulla,Red Delicious,205,113.69,Cloudy,6,2025,Low,107.61
+2023-12-16,Baramulla,Golden Delicious,441,52.46,Sunny,12,2023,High,64.15
+2024-06-17,Srinagar,Golden Delicious,206,72.15,Early Snow,6,2024,Low,80.91
+2024-03-12,Pulwama,Ambri,184,79.97,Early Snow,3,2024,High,107.86
+2023-07-31,Sopore,Golden Delicious,586,83.02,Rainy,7,2023,Medium,87.93
+2025-07-20,Sopore,Gala,211,104.01,Rainy,7,2025,High,124.46
+2023-11-22,Shopian,Red Delicious,199,75.82,Rainy,11,2023,Medium,84.61
+2025-01-14,Shopian,Ambri,360,82.75,Early Snow,1,2025,Medium,97.79
+2024-03-29,Pulwama,Golden Delicious,184,45.23,Rainy,3,2024,Low,49.83
+2023-07-09,Shopian,Ambri,287,92.91,Rainy,7,2023,High,121.26
+2023-08-25,Shopian,Ambri,538,98.45,Sunny,8,2023,High,118.89
+2023-05-18,Srinagar,Gala,446,84.56,Cloudy,5,2023,Low,81.96
+2024-05-18,Baramulla,Golden Delicious,281,74.17,Rainy,5,2024,Low,73.69
+2023-02-03,Baramulla,Red Delicious,277,89.44,Cloudy,2,2023,Medium,94.71
+2025-01-30,Sopore,Golden Delicious,499,58.42,Sunny,1,2025,Low,57.12
+2025-06-06,Srinagar,Gala,302,83.44,Cloudy,6,2025,Medium,91.84
+2024-03-13,Baramulla,Red Delicious,370,89.75,Early Snow,3,2024,High,111.39
+2024-02-08,Srinagar,Red Delicious,517,90.25,Sunny,2,2024,Medium,95.83
+2025-04-26,Shopian,Golden Delicious,90,84.85,Early Snow,4,2025,High,113.41
+2024-07-25,Baramulla,Red Delicious,500,113.99,Rainy,7,2024,Medium,121.83
+2024-02-12,Pulwama,Ambri,482,68.82,Early Snow,2,2024,Low,80.16
+2023-10-29,Srinagar,Red Delicious,512,67.23,Rainy,10,2023,Medium,68.09
+2023-04-03,Srinagar,Red Delicious,188,99.99,Rainy,4,2023,High,122.58
+2024-02-07,Baramulla,Ambri,233,82.63,Early Snow,2,2024,Low,92.91
+2024-04-09,Srinagar,Golden Delicious,306,75.8,Early Snow,4,2024,Low,86.77
+2023-11-28,Sopore,Red Delicious,510,79.87,Sunny,11,2023,Low,78.18
+2024-10-11,Pulwama,Red Delicious,573,81.4,Early Snow,10,2024,High,112.87
+2024-09-18,Sopore,Gala,224,74.51,Early Snow,9,2024,Low,86.18
+2025-07-23,Pulwama,Golden Delicious,233,72.81,Rainy,7,2025,Low,73.74
+2025-02-26,Shopian,Gala,506,79.79,Cloudy,2,2025,Medium,82.14
+2023-10-23,Sopore,Red Delicious,53,83.7,Rainy,10,2023,Low,78.1
+2024-09-29,Pulwama,Red Delicious,560,69.6,Early Snow,9,2024,Medium,86.17
+2024-07-10,Shopian,Gala,537,93.66,Rainy,7,2024,Low,88.37
+2024-04-09,Baramulla,Gala,56,69.85,Sunny,4,2024,High,85.97
+2023-09-08,Srinagar,Ambri,239,65.01,Rainy,9,2023,Low,61.06
+2023-06-01,Shopian,Ambri,83,115.27,Sunny,6,2023,Low,111.56
+2024-11-14,Srinagar,Ambri,100,52.14,Cloudy,11,2024,Low,49.64
+2023-04-22,Baramulla,Golden Delicious,341,63.85,Rainy,4,2023,High,75.61
+2024-09-17,Srinagar,Golden Delicious,418,46.64,Early Snow,9,2024,High,70.05
+2025-08-11,Shopian,Red Delicious,427,97.88,Cloudy,8,2025,Medium,96.87
+2025-07-08,Baramulla,Red Delicious,116,110.08,Early Snow,7,2025,High,139.87
+2023-10-27,Baramulla,Golden Delicious,331,40.48,Sunny,10,2023,High,52.38
+2023-12-04,Srinagar,Gala,264,75.89,Rainy,12,2023,High,88.35
+2024-09-18,Shopian,Red Delicious,344,65.84,Sunny,9,2024,Medium,71.39
+2024-03-13,Srinagar,Ambri,412,89.4,Cloudy,3,2024,High,111.53
+2025-08-07,Sopore,Gala,234,76.68,Early Snow,8,2025,Medium,92.21
+2025-06-23,Srinagar,Golden Delicious,51,76.46,Cloudy,6,2025,Low,70.89
+2023-05-02,Shopian,Gala,262,103.81,Sunny,5,2023,High,125.9
+2025-03-29,Srinagar,Gala,391,73.48,Early Snow,3,2025,Low,91.41
+2023-12-25,Srinagar,Golden Delicious,256,53.14,Sunny,12,2023,High,64.58
+2024-12-07,Pulwama,Ambri,357,74.8,Sunny,12,2024,Medium,74.49
+2024-06-02,Srinagar,Ambri,391,89.44,Sunny,6,2024,Low,84.27
+2023-12-16,Baramulla,Red Delicious,388,80.81,Rainy,12,2023,Low,78.19
+2025-05-03,Pulwama,Gala,189,78.42,Early Snow,5,2025,Low,90.94
+2024-05-08,Sopore,Gala,473,95.0,Cloudy,5,2024,Medium,99.97
+2025-08-08,Shopian,Ambri,598,87.38,Cloudy,8,2025,High,105.95
+2023-01-20,Sopore,Ambri,202,91.6,Cloudy,1,2023,Low,84.84
+2023-10-15,Shopian,Ambri,597,74.74,Early Snow,10,2023,High,102.04
+2025-05-12,Sopore,Gala,169,84.23,Rainy,5,2025,High,99.41
+2025-06-04,Pulwama,Ambri,473,91.19,Sunny,6,2025,Medium,98.81
+2023-03-30,Baramulla,Golden Delicious,359,52.1,Cloudy,3,2023,Medium,57.68
+2023-08-10,Srinagar,Ambri,433,81.81,Rainy,8,2023,Low,78.22
+2025-03-14,Shopian,Golden Delicious,568,68.12,Sunny,3,2025,Medium,72.81
+2023-01-26,Baramulla,Golden Delicious,545,52.12,Rainy,1,2023,Medium,55.37
+2025-01-20,Srinagar,Ambri,150,55.49,Cloudy,1,2025,Low,54.54
+2025-04-21,Srinagar,Golden Delicious,87,81.38,Rainy,4,2025,High,101.37
+2024-04-15,Baramulla,Red Delicious,95,112.72,Sunny,4,2024,Medium,121.43
+2024-12-04,Srinagar,Red Delicious,97,85.71,Cloudy,12,2024,Medium,91.3
+2023-04-16,Srinagar,Ambri,369,90.06,Sunny,4,2023,High,107.62
+2024-10-16,Sopore,Ambri,343,79.93,Rainy,10,2024,Low,80.55
+2023-10-11,Srinagar,Ambri,170,63.88,Early Snow,10,2023,High,89.11
+2023-10-07,Sopore,Golden Delicious,65,50.0,Cloudy,10,2023,Low,51.8
+2025-09-08,Srinagar,Red Delicious,408,63.45,Rainy,9,2025,High,71.08
+2024-07-16,Pulwama,Ambri,340,90.6,Rainy,7,2024,High,105.53
+2024-08-10,Sopore,Golden Delicious,396,55.93,Sunny,8,2024,Medium,60.49
+2024-07-07,Baramulla,Red Delicious,532,101.37,Rainy,7,2024,Low,100.59
+2025-07-13,Shopian,Red Delicious,138,122.61,Early Snow,7,2025,Low,128.25
+2024-03-12,Baramulla,Golden Delicious,414,54.98,Early Snow,3,2024,High,76.81
+2023-11-16,Pulwama,Golden Delicious,184,48.31,Sunny,11,2023,Medium,53.08
+2023-04-06,Baramulla,Red Delicious,526,110.36,Early Snow,4,2023,Medium,124.14
+2024-04-26,Sopore,Golden Delicious,314,67.57,Rainy,4,2024,High,85.16
+2025-07-23,Pulwama,Gala,388,88.01,Rainy,7,2025,High,103.51
+2025-03-18,Pulwama,Gala,116,58.04,Early Snow,3,2025,Low,72.61
+2024-05-01,Shopian,Ambri,224,100.48,Early Snow,5,2024,Medium,122.41
+2023-10-17,Pulwama,Golden Delicious,159,40.0,Sunny,10,2023,Medium,46.92
+2023-11-30,Srinagar,Red Delicious,522,72.37,Cloudy,11,2023,High,90.04
+2024-02-15,Srinagar,Gala,299,60.65,Rainy,2,2024,High,74.26
+2024-07-15,Sopore,Gala,398,95.33,Early Snow,7,2024,Low,99.79
+2023-08-02,Srinagar,Gala,400,70.93,Early Snow,8,2023,High,97.03
+2024-07-11,Sopore,Golden Delicious,548,78.17,Sunny,7,2024,High,91.91
+2023-04-28,Srinagar,Gala,149,64.5,Cloudy,4,2023,High,78.6
+2025-04-21,Baramulla,Golden Delicious,121,89.3,Cloudy,4,2025,Medium,96.65
+2024-09-04,Shopian,Gala,112,69.85,Cloudy,9,2024,Medium,74.06
+2023-04-03,Sopore,Golden Delicious,202,80.18,Sunny,4,2023,Low,78.8
+2024-04-08,Srinagar,Ambri,507,85.55,Early Snow,4,2024,High,118.73
+2023-07-20,Sopore,Ambri,361,110.72,Cloudy,7,2023,High,134.48
+2025-07-29,Baramulla,Ambri,58,98.51,Sunny,7,2025,High,118.35
+2024-09-18,Srinagar,Gala,113,60.38,Rainy,9,2024,Medium,67.16
+2024-01-14,Srinagar,Red Delicious,417,82.17,Sunny,1,2024,High,97.77
+2023-04-23,Pulwama,Red Delicious,453,105.81,Rainy,4,2023,Medium,115.46
+2024-10-02,Pulwama,Gala,495,45.09,Early Snow,10,2024,Medium,57.69
+2024-07-12,Sopore,Golden Delicious,242,81.32,Early Snow,7,2024,Low,90.34
+2024-07-22,Baramulla,Ambri,345,96.39,Early Snow,7,2024,Low,104.48
+2025-06-12,Sopore,Golden Delicious,66,78.21,Sunny,6,2025,Low,79.86
+2023-05-28,Baramulla,Gala,190,72.19,Rainy,5,2023,Low,67.49
+2024-10-19,Baramulla,Gala,234,54.17,Early Snow,10,2024,High,74.37
+2024-04-10,Srinagar,Gala,413,83.59,Early Snow,4,2024,Medium,105.57
+2023-08-20,Sopore,Gala,560,75.17,Sunny,8,2023,High,92.14
+2025-05-17,Sopore,Ambri,425,94.92,Early Snow,5,2025,High,124.31
+2023-02-04,Shopian,Gala,543,77.0,Cloudy,2,2023,Low,73.35
+2025-09-11,Shopian,Golden Delicious,579,65.25,Cloudy,9,2025,Medium,71.92
+2023-03-22,Srinagar,Red Delicious,129,76.11,Rainy,3,2023,Medium,81.85
+2024-12-01,Srinagar,Ambri,597,78.99,Sunny,12,2024,Medium,87.41
+2025-03-08,Shopian,Gala,530,92.64,Early Snow,3,2025,High,120.49
+2024-08-10,Pulwama,Gala,346,58.51,Cloudy,8,2024,Medium,59.74
+2023-06-21,Shopian,Ambri,534,108.13,Cloudy,6,2023,Low,103.72
+2024-08-15,Sopore,Red Delicious,77,102.9,Cloudy,8,2024,High,123.11
+2023-10-21,Baramulla,Red Delicious,128,72.44,Rainy,10,2023,High,88.76
+2025-05-21,Pulwama,Ambri,337,88.32,Rainy,5,2025,High,112.84
+2023-10-09,Pulwama,Red Delicious,228,62.14,Sunny,10,2023,High,77.02
+2025-07-20,Srinagar,Golden Delicious,229,86.19,Early Snow,7,2025,Medium,103.21
+2023-09-25,Sopore,Gala,83,63.48,Rainy,9,2023,High,76.93
+2023-12-18,Shopian,Golden Delicious,472,63.56,Rainy,12,2023,Medium,72.68
+2025-02-27,Baramulla,Golden Delicious,221,40.0,Early Snow,2,2025,High,67.6
+2023-08-04,Srinagar,Ambri,320,63.61,Sunny,8,2023,High,77.35
+2025-02-12,Shopian,Red Delicious,458,96.57,Rainy,2,2025,Medium,103.34
+2024-05-02,Pulwama,Gala,449,72.22,Rainy,5,2024,Medium,78.61
+2024-04-30,Pulwama,Golden Delicious,345,86.19,Early Snow,4,2024,Low,90.48
+2025-08-07,Baramulla,Gala,92,66.52,Cloudy,8,2025,High,79.51
+2023-04-10,Srinagar,Ambri,329,98.41,Early Snow,4,2023,High,130.23
+2023-12-10,Pulwama,Ambri,450,69.87,Sunny,12,2023,Medium,76.33
